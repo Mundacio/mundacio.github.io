@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VITRINA · Estudio de nichos de contenido de pago · Shelby Agency</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0 }
+*{box-sizing:border-box}
+html{margin:0;padding:0;background:#F6F5F0}
+body{margin:0 auto;padding:0;background:#F6F5F0;width:794px;color:#0B1F16;
+  font-family:Inter,system-ui,-apple-system,'Helvetica Neue',sans-serif;
+  font-size:12pt;line-height:1.6;-webkit-font-smoothing:antialiased}
+
+/* Una sola superficie. El bloque no se distingue por caja ni por color de fondo,
+   sino por el aire de arriba y el filete que lo abre. */
+.pagina{width:794px;padding:0 56px;margin:0;position:relative;background:#F6F5F0}
+.fila{display:grid;grid-template-columns:115mm 55mm;column-gap:5mm;align-items:start}
+.col{min-width:0}
+.ancho{grid-column:1 / -1}
+.margen{font-size:8.5pt;line-height:1.45;color:#5C6F66}
+.margen p{margin:0 0 5px;max-width:none}
+.margen b{font-weight:600;color:#0B1F16}
+
+h1,h2,h3,.titulo{font-family:'Playfair Display',Georgia,serif;font-weight:700;color:#0B1F16}
+
+/* Cada capítulo abre con un filete dorado a todo el ancho. El título no sube de
+   tamaño para destacar: lo separa el aire, no un recurso nuevo. */
+h2.sec{font-size:18.5pt;line-height:1.14;letter-spacing:-.01em;
+  margin:9mm 0 4.5mm;padding-top:5mm;border-top:1px solid #A9853A}
+h2.sec .num{display:block;font-family:Inter,sans-serif;font-size:8.5pt;font-weight:600;
+  letter-spacing:.16em;color:#A9853A;margin:0 0 2.5mm;text-transform:uppercase}
+h2.sec.plana{border-top:0;padding-top:0;margin-top:0}
+h3{font-size:13.5pt;line-height:1.25;margin:6mm 0 2mm;font-weight:700}
+p{margin:0 0 3.4mm;max-width:118mm}
+.entrada{font-size:13.5pt;line-height:1.5;color:#0B1F16;max-width:118mm;margin:0 0 6mm}
+
+.regla-gold{border:0;border-top:1px solid #A9853A;margin:5mm 0}
+.regla-soft{border:0;border-top:.5pt solid rgba(11,31,22,.16);margin:4mm 0}
+
+/* Tablas: sin verticales, sin rayas alternas, sin relleno. La cabecera se
+   alinea con sus datos y los números van a la derecha. */
+table{width:100%;border-collapse:collapse;font-size:8.5pt;line-height:1.4;
+  font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:8.5pt;font-weight:600;color:#0B1F16;
+  padding:0 3px 1.6mm;border-bottom:.25pt solid rgba(11,31,22,.16);
+  vertical-align:top;white-space:nowrap}
+/* la cabecera de tabla es sólo la del thead: un th suelto es una etiqueta de fila */
+thead th{text-transform:uppercase;letter-spacing:.06em;color:#5C6F66;
+  border-bottom:.75pt solid #A9853A;vertical-align:bottom}
+td{padding:1.8mm 3px;border-bottom:.25pt solid rgba(11,31,22,.07);
+  vertical-align:baseline;color:#0B1F16}
+tbody tr:last-child td{border-bottom:.5pt solid rgba(11,31,22,.16)}
+th:first-child,td:first-child{padding-left:0}
+td:first-child{white-space:nowrap}
+th:last-child,td:last-child{padding-right:0}
+td.r,th.r{text-align:right}
+tr.hl td{font-weight:600}
+tr.hl td.r{color:#1B6B45}
+
+/* El hallazgo se marca con un filete en el margen, no con una caja. */
+.hall{border-left:2px solid #A9853A;padding:0 0 0 5mm;margin:6mm 0 0;break-inside:avoid}
+.hall .hn{font-size:8.5pt;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:#5C6F66;margin-bottom:1.5mm}
+.hall h3{margin:0 0 2mm;font-size:13.5pt}
+.hall p{margin:0;max-width:113mm;font-size:13.5pt;line-height:1.5}
+.hall b{color:#0B1F16;font-weight:600}
+
+.nicard{border-top:.5pt solid rgba(11,31,22,.16);padding:4mm 0 3mm;break-inside:avoid}
+.nicard .cab{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2mm}
+.nicard .nn{font-family:'Playfair Display',Georgia,serif;font-size:13.5pt;font-weight:700}
+.nicard .fam{font-size:8.5pt;color:#5C6F66;margin-top:1mm;line-height:1.4}
+.nicard .cifra{font-family:'Playfair Display',Georgia,serif;font-size:18.5pt;font-weight:700;
+  line-height:1;color:#1B6B45}
+.nicard .cifra small{display:block;font-family:Inter,sans-serif;font-size:8.5pt;font-weight:400;
+  color:#5C6F66;margin-top:1mm}
+
+.flujo{display:flex;align-items:flex-start;margin:5mm 0 6mm}
+.flujo .paso{flex:1;padding-right:4mm;border-right:.5pt solid rgba(11,31,22,.16)}
+.flujo .paso:last-child{border-right:0;padding-right:0}
+.flujo .cif{font-family:'Playfair Display',Georgia,serif;font-size:18.5pt;font-weight:700;
+  line-height:1;color:#1B6B45}
+.flujo .lab{font-size:8.5pt;color:#5C6F66;margin-top:1.5mm;line-height:1.35}
+.flujo .sel{flex:0 0 auto;padding:0 4mm;font-size:8.5pt;color:#5C6F66;align-self:center;
+  text-align:center;max-width:34mm;line-height:1.35}
+
+.portada{background:#F6F5F0;color:#0B1F16;height:1020px;width:794px;position:relative;overflow:hidden}
+.portada .marca{position:absolute;top:46px;left:56px;font-size:8.5pt;font-weight:600;
+  letter-spacing:.14em;text-transform:uppercase;color:#0B1F16}
+.portada .bloque{position:absolute;top:252px;left:56px;right:56px}
+.portada h1{color:#0B1F16;font-size:44pt;line-height:1.05;margin:0 0 6mm;letter-spacing:-.015em}
+.portada .sub{font-family:Inter,sans-serif;font-weight:500;font-size:13.5pt;line-height:1.4;
+  color:#0B1F16;max-width:112mm;margin:0 0 7mm}
+.portada .neon{width:26mm;height:.8mm;background:#A9853A;margin:0 0 7mm}
+.portada .alcance{font-size:8.5pt;color:#5C6F66;line-height:1.8}
+.portada .alcance span{display:block}
+.portada .pie{position:absolute;bottom:46px;left:56px;right:56px;font-size:8.5pt;color:#5C6F66}
+.portada .pie span{color:#5C6F66}
+
+.aviso{border-top:.5pt solid rgba(11,31,22,.16);padding:3mm 0;margin:5mm 0;
+  font-size:8.5pt;color:#5C6F66}
+.firma{margin-top:8mm;border-top:1px solid #A9853A;padding-top:3mm;font-size:8.5pt;color:#5C6F66}
+.cierre{margin-top:8mm;border-top:1px solid #A9853A;padding-top:3mm;font-size:8.5pt;color:#5C6F66}
+.nota{font-size:8.5pt;color:#5C6F66;line-height:1.5;margin-top:2mm;max-width:118mm}
+.cifra-suelta{font-family:'Playfair Display',Georgia,serif;font-size:18.5pt;font-weight:700;
+  line-height:1;color:#1B6B45}
+
+.onepager{background:#F6F5F0;color:#0B1F16;padding:0 56px;min-height:940px;width:794px;
+  display:flex;flex-direction:column;justify-content:space-between}
+.onepager h2.sec{margin:0 0 3mm;border-top:0;padding-top:0}
+.onepager .entrada{color:#0B1F16;max-width:none;margin-bottom:8mm}
+.onepager .cifras{display:grid;grid-template-columns:1fr 1fr;column-gap:12mm;row-gap:5mm;margin:0 0 8mm}
+.onepager .cf{border-top:.5pt solid rgba(11,31,22,.16);padding-top:2mm}
+.onepager .cf b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:18.5pt;
+  line-height:1;color:#1B6B45;margin-bottom:1.5mm}
+.onepager .cf span{display:block;font-size:8.5pt;line-height:1.45;color:#5C6F66}
+.onepager .apuesta{border-top:1px solid #A9853A;padding-top:3mm;margin:0 0 6mm}
+.onepager .an{font-size:8.5pt;letter-spacing:.12em;text-transform:uppercase;color:#5C6F66;margin-bottom:2mm}
+.onepager .apuesta p{color:#0B1F16;font-size:12pt;line-height:1.55;margin:0;max-width:none}
+.onepager .apuesta b{color:#1B6B45;font-weight:600}
+.onepager .nota{color:#5C6F66}
+
+/* ---------------- escala, medida y reglas duras de la edición clara ------ */
+body{background:#F6F5F0;color:#0B1F16;font-size:12pt;line-height:1.55}
+p, .entrada, .nlec{max-width:138mm}
+.nota{max-width:none}
+h2.sec{font-size:18.5pt;line-height:1.14;letter-spacing:-.012em}
+h3{font-size:13.5pt;line-height:1.3;margin:6mm 0 2mm}
+.entrada{font-size:13.5pt;line-height:1.45;margin-bottom:5mm}
+.nota,.nlec,.fam,.lab,.alcance,.pie,.firma,.cierre{font-size:8.5pt;color:#5C6F66}
+.cifra,.cif,.cf b,.cifra-suelta,.kicker{color:#1B6B45}
+.cifra,.cif,.cifra-suelta{font-size:18.5pt;line-height:1.06}
+
+/* el documento fluye: la página la decide el renderizador, no el HTML */
+section.pagina{padding:0 60px;width:auto}
+section{padding:0 60px}
+.opener{border-top:2px solid #A9853A;padding-top:5mm;margin-top:10mm;margin-bottom:5mm;
+  break-inside:avoid}
+.opener h2.sec{margin:0 0 2.5mm}
+h2.sec span{font-size:8.5pt;letter-spacing:.18em;color:#1B6B45;font-weight:600}
+
+/* tablas: escalera de filetes, cifras tabulares, unidad en la cabecera */
+table{font-size:8.5pt;line-height:1.4}
+thead th{font-size:8.5pt;letter-spacing:.09em;color:#5C6F66;
+  border-bottom:1.5px solid #0B1F16;padding:0 4px 1.8mm}
+td{padding:1.6mm 4px;border-bottom:.5px solid rgba(11,31,22,.07);color:#0B1F16}
+tbody tr:last-child td{border-bottom:.5px solid rgba(11,31,22,.16)}
+th:first-child,td:first-child{padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+tr.hl td{font-weight:600;background:rgba(27,107,69,.07)}
+tr.hl td.r{color:#1B6B45;font-weight:600}
+table.grid td:first-child{width:7mm}
+
+/* bloques: aire y filete, cero cajas */
+.hall{border-left:2px solid #A9853A;padding-left:4mm;margin:5mm 0}
+.hall .hn{font-size:8.5pt;color:#1B6B45;letter-spacing:.14em}
+.hall p{font-size:12pt;line-height:1.5}
+.cf,.aviso,.apuesta,.caso,.firma,.cierre{background:none}
+.apuesta{border-top:1px solid #0B1F16;border-bottom:0;border-left:0;padding:3mm 0 0}
+.aviso{border-left:2px solid #A9853A;border-top:0;padding:0 0 0 4mm}
+.caso{border-top:1px solid #0B1F16;border-bottom:.5px solid rgba(11,31,22,.16);padding:3mm 0}
+.cf{border-top:.5px solid rgba(11,31,22,.16);padding-top:2mm}
+.cf b{font-size:18.5pt;line-height:1.06}
+
+/* fichas por nicho */
+.nicard{border-top:.5px solid rgba(11,31,22,.16);padding:3.5mm 0 3mm}
+.nicard .nn{font-size:12pt}
+.nicard .cifra{font-size:18.5pt}
+.nicard .cifra small{font-size:8.5pt;color:#5C6F66}
+
+/* gráficos: al 83% para que dos unidades quepan en una página */
+svg{width:83%;max-width:560px;height:auto;display:block;margin:3mm 0 1mm}
+
+/* portada clara: el vacío entre bloques, no debajo */
+.portada{background:#F6F5F0;color:#0B1F16;height:1010px;padding:64px 60px 34px;
+  display:flex;flex-direction:column;justify-content:space-between}
+.ptop{display:flex;justify-content:space-between;font-size:8.5pt;
+  letter-spacing:.14em;text-transform:uppercase;color:#5C6F66}
+.ptop b{color:#0B1F16;font-weight:600}
+.pmedio{margin-top:auto;margin-bottom:auto}
+.kicker{font-size:8.5pt;letter-spacing:.28em;text-transform:uppercase;color:#1B6B45;
+  font-weight:600;margin-bottom:6mm;font-family:Inter,sans-serif}
+.portada h1{font-size:44pt;line-height:1.02;letter-spacing:-.02em;
+  max-width:15ch;margin:0 0 7mm}
+.dek{font-size:13.5pt;line-height:1.45;color:#5C6F66;max-width:104mm;margin:0}
+.pcifras{display:flex;border-top:2px solid #0B1F16;padding-top:5mm;margin-bottom:7mm}
+.pcifras .cf{width:33.33%;border-top:0;padding:0 6mm 0 0}
+.pcifras .cf b{font-size:44pt;line-height:1.02}
+.pcifras .cf span{font-size:8.5pt;color:#5C6F66}
+.pbot{display:flex;gap:8mm;border-top:.5px solid rgba(11,31,22,.16);padding-top:4mm}
+.meta{font-size:8.5pt;line-height:1.5;color:#5C6F66}
+.meta b{display:block;letter-spacing:.12em;text-transform:uppercase;color:#0B1F16;font-weight:600}
+
+/* ---------------- R1 · dos zonas --------------------------------------- */
+.franja{display:block;margin-bottom:2mm}
+/* el filete ocupa la caja entera; el texto se queda en la medida. Así la
+   página se lee como una retícula completa, no como una columna con un hueco. */
+.franja>.cuerpo{min-width:0}
+.franja>.cuerpo>.mod{width:100%}
+.franja>.lado{display:flex;justify-content:flex-end;font-size:8.5pt;
+  line-height:1.45;color:#5C6F66;padding-top:1mm}
+.franja>.lado>*{max-width:92mm;width:100%}
+.franja>.lado>*{margin:0 0 4mm}
+.franja>.lado .nota{border-top:.5px solid rgba(11,31,22,.16);padding-top:2mm;font-size:8.5pt}
+.franja>.lado .mod{border-top-width:1px}
+.franja>.lado .mod h3,.franja>.lado .mod p{font-size:8.5pt;line-height:1.45}
+.franja-full{grid-column:1 / -1;margin:0 0 3mm}
+.franja-full table,.franja-full svg{width:100%;max-width:none}
+.franja-full svg{max-width:674px}
+
+/* ---------------- R3 · cifras en módulo ------------------------------- */
+.embudo{display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid #0B1F16;
+  padding-top:4mm;margin:2mm 0 3mm}
+.embudo .paso{border-left:.5px solid rgba(11,31,22,.16);padding:0 4mm;min-width:0}
+.embudo .paso:first-child{border-left:0;padding-left:0}
+.embudo .cif{font-family:'Playfair Display',Georgia,serif;font-size:18.5pt;line-height:1;
+  color:#1B6B45;font-weight:700}
+.embudo .lab{font-size:8.5pt;line-height:1.45;color:#5C6F66;margin-top:2mm}
+.embudo+.nota{margin-top:0;max-width:138mm}
+
+/* ---------------- R2 · un solo primitivo de énfasis -------------------- */
+.mod{border-top:2px solid #A9853A;padding-top:3mm;margin:0 0 6mm;break-inside:avoid}
+.mod>.et{font-size:8.5pt;letter-spacing:.16em;text-transform:uppercase;color:#1B6B45;
+  font-weight:600;margin:0 0 2mm}
+.mod h3{font-size:13.5pt;line-height:1.25;margin:0 0 2mm}
+.mod p:last-child{margin-bottom:0}
+.mod.n1{border-top-color:#0B1F16;border-top-width:2px}
+.mod.n1 h3{font-size:18.5pt}
+.mod.n3{border-top:.5px solid rgba(11,31,22,.16);padding-top:2mm}
+.mod.n3 h3{font-size:12pt}
+/* el filete ya es el borde: ninguna caja lleva relleno ni borde completo */
+.mod,.franja,.franja-full{background:none;box-shadow:none}
+</style>
+</head><body>
+
+<section class="portada">
+  <div class="ptop"><b>SHELBY AGENCY</b><span>Estudio de mercado · diciembre 2026</span></div>
+  <div class="pmedio">
+    <div class="kicker">Vitrina</div>
+    <h1>Dónde está el espacio libre</h1>
+    <p class="dek">Veintiún nichos de contenido de pago, medidos en la primera página
+    de su Instagram público: qué se vende, a qué precio y por dónde se capta.</p>
+  </div>
+  <div>
+    <div class="pcifras">
+      <div class="cf"><b>1.934</b><span>perfiles censados en directorios públicos</span></div>
+      <div class="cf"><b>59</b><span>referentes medidos pieza por pieza</span></div>
+      <div class="cf"><b>671</b><span>piezas contadas en su cuenta pública</span></div>
+    </div>
+    <div class="pbot">
+      <div class="meta"><b>Preparado para</b><span>Shelby Agency</span></div>
+      <div class="meta"><b>Corte de datos</b><span>9 de diciembre de 2026</span></div>
+      <div class="meta"><b>Uso</b><span>Interno · no circular</span></div>
+    </div>
+  </div>
+</section>
+<section class="bloque"><div class="franja"><div class="cuerpo"><h2 class="sec"><span class="num">01 · </span>Resumen ejecutivo</h2><p class="entrada">El mercado no es uno. Son veintiuno, y la diferencia entre el primero y el último es de mil novecientas veces.</p><p class="entrada">Eso significa que la decisión de a qué nicho entrar importa más que cualquier otra cosa que una agencia haga después: el contenido, el precio y la promoción pueden mejorar un nicho, pero no lo cambian de orden de magnitud.</p><div class="mod n2"><p class="et">Hallazgo uno</p>
+    
+    <div class="keep"><h3>La brecha es de cuerpo, no de esfuerzo.</h3><p>Morena rinde una mediana de 11.413 likes por pieza; trend cocina, 6. Entre los dos hay un factor de 1.902 con el mismo esfuerzo de producción, la misma herramienta de medida y el mismo mercado.</p></div><p>Los cuatro nichos de arriba, morena, gordita, trans femenina y fitness gimnasio, están entre 3.902 y 11.413. Los seis de abajo no llegan a cien.</p>
+  </div><div class="mod n2"><p class="et">Hallazgo dos</p>
+    
+    <div class="keep"><h3>El formato no hace el alcance.</h3><p>La correlación entre porcentaje de reels y mediana del nicho es de -0,17: ninguna. Tetonas publica 83% en reel y su mediana es de 2.581; musculoso publica 19% y rinde 1.749.</p></div><p>Recomendar reels como estrategia general es recomendar lo que ya hace todo el mundo.</p>
+  </div><div class="mod n2"><p class="et">Hallazgo tres</p>
+    
+    <div class="keep"><h3>El precio acompaña al alcance; no hay dato para decir que lo cree.</h3><p>La correlación de rangos entre precio mensual y mediana es de 0,55, positiva y moderada. Quien cobra más tiende a tener más alcance, pero el orden causal corre al revés: primero se construye la audiencia, después se sube el precio.</p></div>
+  </div><div class="mod n2"><p class="et">Hallazgo cuatro</p>
+    
+    <div class="keep"><h3>El outlier aparece en cualquier altura.</h3><p>103 de las 671 piezas medidas duplican o más la mediana de su propia cuenta: 15,4% del total. La tasa es casi la misma en los diez nichos de arriba (16,9%) que en los once de abajo (13,7%). No es un premio del nicho grande: es una pieza suelta que se sale del patrón, y saber leerla es el oficio.</p></div>
+  </div><div class="mod n2"><p class="et">Hallazgo cinco</p>
+    
+    <div class="keep"><h3>Sin Instagram también se capta, y se ve cómo.</h3><p>Los 59 declaran Instagram, pero nueve tienen esa cuenta dormida, con mediana cero, y siguen operando. Solo uno de esos nueve muestra su contador de suscriptores, y es el extremo del estudio: una página gratis con 123.740 suscriptores y una mediana de cero en Instagram.</p></div><p>El contador de suscriptores de OnlyFans apenas se publica: 125 de 1.221 perfiles. En la muestra lo muestran siete cuentas gratis y ninguna de pago. El motor de esas cuentas es la página gratis dentro del buscador de OnlyFans y los directorios indexados, no la red social.</p>
+  </div><div class="mod n1"><p class="et">La apuesta</p><p>Tres nichos de alcance alto y precio defendible, <b>morena</b>, <b>gordita</b> y <b>trans femenina</b>, donde la mediana va de 3.998 a 11.413 y el precio mediano de 15 a 20 dólares. Dos de volumen con captación por página gratis, <b>shemale</b> y <b>fitness coach</b>, que es el modelo que sostiene cuentas de 30.615 suscriptores sin audiencia social. Y un nicho de formato, <b>tetonas</b>, donde el reel domina con 83% y el precio de entrada es el más bajo del cuadro.</p></div></div></div></section><section class="bloque"><div class="franja"><div class="cuerpo"><h2 class="sec"><span class="num">02 · </span>La muestra, medida</h2><p class="entrada">Antes de cualquier conclusión, el recorrido de la evidencia: de 1.934 perfiles reunidos en directorios y búsqueda a 59 creadores con medición completa. Lo que se pierde por el camino se dice, porque es la mitad de la credibilidad del resto.</p></div></div><div class="franja-full"><div class="embudo"><div class="paso"><div class="cif">1.934</div><div class="lab">perfiles recopilados<br>de directorios públicos y búsqueda por etiqueta</div></div><div class="paso"><div class="cif">1.296</div><div class="lab">fichas de OnlyFans<br>consultadas una por una</div></div><div class="paso"><div class="cif">1.221</div><div class="lab">perfiles legibles<br>94,2% de las consultadas</div></div><div class="paso"><div class="cif">608</div><div class="lab">con Instagram<br>declarado en la ficha</div></div><div class="paso"><div class="cif">59</div><div class="lab">referentes medidos<br>en 671 piezas</div></div></div><p class="nota">De 608 con Instagram a 59 medidos: selección por cupos · techo · replicable · emergente.</p></div><div class="franja"><div class="cuerpo"><div class="dos">
+    <div>
+      <div class="keep"><h3>Tres de cada cuatro perfiles son legibles</h3><p>De 1.296 fichas consultadas en OnlyFans, 1.221 devolvieron perfil público completo: 94,2%. Las 74 restantes no existen o están cerradas. Sobre los legibles, 608 declaran Instagram en la ficha y 901 tuvieron actividad en los últimos sesenta días.</p></div>
+      <p>La caída fuerte está antes: de 1.934 candidatos iniciales solo 1.296 sobrevivieron al filtro de existencia real. Eso ya es un dato del mercado: un tercio de lo que los directorios listan como activo no lo está.</p>
+    </div>
+    <div>
+      <div class="keep"><h3>El mapa es argentino y colombiano</h3><p>Entre los 1.221 perfiles legibles, Colombia (205) y Argentina (197) quedan arriba, seguidos de México (189), Perú (89), Venezuela (73). Brasil no aparece en el corte pese a ser el mercado más grande de la región, y la lectura más probable es de idioma: su producción se organiza en portugués.</p></div>
+      <table class="mini"><tr><td class="nm">Colombia</td><td class="r">205</td><td class="r dim">17%</td></tr><tr><td class="nm">Argentina</td><td class="r">197</td><td class="r dim">16%</td></tr><tr><td class="nm">México</td><td class="r">189</td><td class="r dim">15%</td></tr><tr><td class="nm">Perú</td><td class="r">89</td><td class="r dim">7%</td></tr><tr><td class="nm">Venezuela</td><td class="r">73</td><td class="r dim">6%</td></tr><tr><td class="nm">EE. UU.</td><td class="r">8</td><td class="r dim">1%</td></tr><tr><td class="nm">Otras declaraciones</td><td class="r">183</td><td class="r dim">15%</td></tr><tr><td class="nm">Sin declarar</td><td class="r">277</td><td class="r dim">23%</td></tr><tr><td class="nm" style="padding-top:2px">Total legibles</td><td class="r" style="padding-top:2px">1.221</td><td class="r dim" style="padding-top:2px">100%</td></tr></table><p class="nota">Ubicación tal como la declara el perfil. No verificada. Brasil no aparece: su producción se organiza en portugués.</p>
+      <p class="nota">Sobre 1.221 perfiles legibles. sin declarar (277) no declaran ubicación.</p>
+    </div>
+  </div><div class="keep"><h3>La estructura de precio del mercado</h3><p>De 1.221 perfiles legibles, 356 tienen la suscripción en cero: el 29%. La mediana general es de 9,99 dólares, y en las cuentas de pago los precios se agrupan en dos escalones, diez y quince dólares. La suscripción no es la fuente principal de ingreso en este mercado: es la puerta de entrada a la venta directa.</p></div><p>Eso cambia la lectura de cualquier precio que se compare después. Un creador que cobra cero no está regalando nada: está comprando alcance dentro del buscador de OnlyFans, donde las páginas gratis aparecen y se recomiendan con más facilidad. El dato que lo confirma es estructural: el contador de suscriptores solo se publica en páginas gratis. De 1.221 perfiles, 125 lo muestran, y entre los 59 medidos los siete que lo muestran son todos de suscripción gratuita.</p><div class="mod n3"><p class="et">Límite declarado</p><p>La foto de precio es del 9 de diciembre de 2026 y los precios de OnlyFans cambian por promoción. Donde aparece un precio puede haber una oferta temporal: se cita como precio base visible ese día.</p></div></div></div></section><section class="bloque"><div class="franja"><div class="cuerpo"><div class="opener"><h2 class="sec"><span class="num">03 · </span>El mapa: veintiún nichos</h2><p class="entrada">La tabla es el corazón del estudio. Cada fila es un nicho con tres referentes medidos, salvo las tres marcadas, donde la evidencia se agotó antes de llegar a tres y se dice por qué. La columna de mediana no es un promedio: es el punto medio de las piezas de cada cuenta, y luego el punto medio de las tres cuentas.</p></div></div></div><div class="franja-full"><table class="grid">
+    <thead><tr><th>#</th><th>Nicho</th><th class="r">Mediana · likes</th><th class="r">Piezas</th><th class="r">Outliers</th><th class="r">Reels · %</th><th class="r">Precio · USD</th><th class="r">Rango del nicho</th></tr></thead>
+    <tbody>
+    <tr class="hl">
+<td class="num">01</td>
+<td class="nm">Morena</td>
+<td class="r">11.413</td>
+<td class="r dim">36</td>
+<td class="r dim">7</td>
+<td class="r dim">58%</td>
+<td class="r">$15,50</td>
+<td class="r">$13,99 – $35</td></tr>
+<tr>
+<td class="num">02</td>
+<td class="nm">Gordita / curvy</td>
+<td class="r">5.305</td>
+<td class="r dim">36</td>
+<td class="r dim">5</td>
+<td class="r dim">39%</td>
+<td class="r">$20</td>
+<td class="r">$12 – $25</td></tr>
+<tr>
+<td class="num">03</td>
+<td class="nm">Trans femenina</td>
+<td class="r">3.998</td>
+<td class="r dim">36</td>
+<td class="r dim">4</td>
+<td class="r dim">36%</td>
+<td class="r">$20</td>
+<td class="r">$10 – $50</td></tr>
+<tr>
+<td class="num">04</td>
+<td class="nm">Fitness gimnasio</td>
+<td class="r">3.902</td>
+<td class="r dim">36</td>
+<td class="r dim">6</td>
+<td class="r dim">58%</td>
+<td class="r">$10,50</td>
+<td class="r">gratis – $14,99</td></tr>
+<tr>
+<td class="num">05</td>
+<td class="nm">Tetonas</td>
+<td class="r">2.581</td>
+<td class="r dim">36</td>
+<td class="r dim">9</td>
+<td class="r dim">83%</td>
+<td class="r">$6</td>
+<td class="r">$4,99 – $16</td></tr>
+<tr>
+<td class="num">06</td>
+<td class="nm">Fitness atleta</td>
+<td class="r">1.974</td>
+<td class="r dim">36</td>
+<td class="r dim">5</td>
+<td class="r dim">39%</td>
+<td class="r">$12</td>
+<td class="r">$10 – $15</td></tr>
+<tr>
+<td class="num">07</td>
+<td class="nm">Musculoso</td>
+<td class="r">1.749</td>
+<td class="r dim">25</td>
+<td class="r dim">3</td>
+<td class="r dim">19%</td>
+<td class="r">$12</td>
+<td class="r">$12 – $19,99</td></tr>
+<tr>
+<td class="num">08</td>
+<td class="nm">Culonas</td>
+<td class="r">1.685</td>
+<td class="r dim">36</td>
+<td class="r dim">7</td>
+<td class="r dim">45%</td>
+<td class="r">$10</td>
+<td class="r">gratis – $15</td></tr>
+<tr>
+<td class="num">09</td>
+<td class="nm">Trend lienzo</td>
+<td class="r">1.207</td>
+<td class="r dim">36</td>
+<td class="r dim">8</td>
+<td class="r dim">22%</td>
+<td class="r">gratis</td>
+<td class="r">gratis – $10</td></tr>
+<tr>
+<td class="num">10</td>
+<td class="nm">Anime / cosplay</td>
+<td class="r">1.111</td>
+<td class="r dim">36</td>
+<td class="r dim">5</td>
+<td class="r dim">58%</td>
+<td class="r">$9,99</td>
+<td class="r">gratis – $15</td></tr>
+<tr>
+<td class="num">11</td>
+<td class="nm">Girl next door</td>
+<td class="r">1.052</td>
+<td class="r dim">31</td>
+<td class="r dim">7</td>
+<td class="r dim">31%</td>
+<td class="r">$12,50</td>
+<td class="r">gratis – $20</td></tr>
+<tr>
+<td class="num">12</td>
+<td class="nm">Luxury</td>
+<td class="r">310</td>
+<td class="r dim">36</td>
+<td class="r dim">3</td>
+<td class="r dim">33%</td>
+<td class="r">gratis</td>
+<td class="r">gratis – $20</td></tr>
+<tr>
+<td class="num">13</td>
+<td class="nm">Bear / oso<span class="flag">2/3</span></td>
+<td class="r">256</td>
+<td class="r dim">24</td>
+<td class="r dim">4</td>
+<td class="r dim">46%</td>
+<td class="r">$9</td>
+<td class="r">gratis – $20</td></tr>
+<tr>
+<td class="num">14</td>
+<td class="nm">Gótica</td>
+<td class="r">103</td>
+<td class="r dim">36</td>
+<td class="r dim">6</td>
+<td class="r dim">55%</td>
+<td class="r">$15</td>
+<td class="r">gratis – $19,99</td></tr>
+<tr>
+<td class="num">15</td>
+<td class="nm">Twink</td>
+<td class="r">45</td>
+<td class="r dim">31</td>
+<td class="r dim">4</td>
+<td class="r dim">40%</td>
+<td class="r">$12</td>
+<td class="r">$7,99 – $15,99</td></tr>
+<tr>
+<td class="num">16</td>
+<td class="nm">Ladyboy<span class="flag">1/3</span></td>
+<td class="r">40</td>
+<td class="r dim">12</td>
+<td class="r dim">0</td>
+<td class="r dim">67%</td>
+<td class="r">$39,99</td>
+<td class="r">$7,99 – $15,99</td></tr>
+<tr>
+<td class="num">17</td>
+<td class="nm">Fitness coach<span class="flag">2/3</span></td>
+<td class="r">30</td>
+<td class="r dim">24</td>
+<td class="r dim">7</td>
+<td class="r dim">80%</td>
+<td class="r">gratis</td>
+<td class="r">$7,99 – $15,99</td></tr>
+<tr>
+<td class="num">18</td>
+<td class="nm">Shemale</td>
+<td class="r">30</td>
+<td class="r dim">21</td>
+<td class="r dim">2</td>
+<td class="r dim">17%</td>
+<td class="r">gratis</td>
+<td class="r">gratis</td></tr>
+<tr>
+<td class="num">19</td>
+<td class="nm">Femboy</td>
+<td class="r">22</td>
+<td class="r dim">35</td>
+<td class="r dim">0</td>
+<td class="r dim">59%</td>
+<td class="r">$4,99</td>
+<td class="r">gratis – $10</td></tr>
+<tr>
+<td class="num">20</td>
+<td class="nm">Trend cocina</td>
+<td class="r">6</td>
+<td class="r dim">36</td>
+<td class="r dim">8</td>
+<td class="r dim">56%</td>
+<td class="r">$9,99</td>
+<td class="r">gratis – $12,21</td></tr>
+<tr>
+<td class="num">21</td>
+<td class="nm">Petite</td>
+<td class="r">0</td>
+<td class="r dim">36</td>
+<td class="r dim">3</td>
+<td class="r dim">30%</td>
+<td class="r">$9,98</td>
+</tr>
+    </tbody>
+  </table></div><div class="franja"><div class="cuerpo"><h3>Las seis familias del mercado</h3><p>Los veintiún nichos se agrupan en seis familias, y la familia dice más que el nicho suelto: dentro de cada una el rango de precio y el tipo de audiencia son parecidos, y los operadores se mueven entre nichos vecinos.</p></div><aside class="lado"><p class="nota">Mediana en likes por pieza. Precio: mediana de los tres referentes; «gratis» cuando la mayoría cobra cero. La marca <span class="flag">2/3</span> señala nichos con menos de tres referentes medidos, no nichos pequeños.</p></aside></div><div class="franja-full"><table class="mini2">
+    <thead><tr><th>Familia</th><th>Nichos</th><th class="r">Mediana</th><th class="r">El más fuerte</th><th class="r">Precio</th></tr></thead>
+    <tbody><tr class="hl"><td class="nm">Femenino</td><td class="dim">7</td><td class="r">1.685</td><td class="r dim">Morena</td><td class="r">$10</td></tr>
+<tr><td class="nm">Trans</td><td class="dim">3</td><td class="r">40</td><td class="r dim">Trans femenina</td><td class="r">$20</td></tr>
+<tr><td class="nm">Masculino</td><td class="dim">4</td><td class="r">150</td><td class="r dim">Musculoso</td><td class="r">$10</td></tr>
+<tr><td class="nm">Fitness</td><td class="dim">3</td><td class="r">1.974</td><td class="r dim">Fitness gimnasio</td><td class="r">$10</td></tr>
+<tr><td class="nm">Estetica</td><td class="dim">2</td><td class="r">607</td><td class="r dim">Anime / cosplay</td><td class="r">$12</td></tr>
+<tr><td class="nm">Tendencia</td><td class="dim">2</td><td class="r">606</td><td class="r dim">Trend lienzo</td><td class="r">$4</td></tr></tbody>
+  </table></div><div class="franja"><div class="cuerpo"><h3>Los cuatro de arriba</h3><p><b>Morena</b> (11.413) no tiene competencia cercana y su precio mediano es de 15.5 dólares. <b>Gordita</b> (5.305) es el hallazgo incómodo: el nicho que la industria trata como secundario rinde el doble que fitness, el más profesionalizado. <b>Trans femenina</b> (3.998) combina alcance alto con el rango de precio más ancho del estudio, de diez a cincuenta dólares. <b>Fitness gimnasio</b> (3.902) es el único de los cuatro con producción sistemática y precio bajo.</p><h3>Los tres de abajo, y por qué importan</h3><p><b>Petite</b> marca cero de mediana y es la advertencia del estudio: incluye una cuenta con 123.740 suscriptores en OnlyFans y un Instagram sin movimiento. <b>Trend cocina</b> (6) y <b>shemale</b> (30) muestran lo mismo desde otro ángulo: cuando un nicho se construye sobre una página gratis, el Instagram deja de ser el termómetro. Un cero en esta columna no significa un mercado muerto; significa que ese mercado no se mide por aquí.</p><div class="mod n3"><p class="et">Los tres incompletos</p><p><b>Ladyboy</b> (40, un referente): se agotaron los candidatos latinos con Instagram legible en dos fuentes independientes. <b>Bear</b> (256, dos): el tercero no tenía cuenta legible. <b>Fitness coach</b> (30, dos): los candidatos restantes tenían el perfil privado o sin likes visibles. No se rellenó con cuentas de otro nicho para completar la tabla.</p></div></div><aside class="lado"><p class="nota">Mediana de las medianas de los nichos de cada familia. Precio: mediana de los nichos de la familia.</p></aside></div></section><section class="pagina"><div class="franja"><div class="cuerpo"><h3>Lo que rinden y lo que cobran</h3></div></div><div class="franja-full"><div class="ancho"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 661 615" width="100%" style="max-width:661px;display:block;font-family:Inter, system-ui, -apple-system, 'Helvetica Neue', sans-serif"><rect width="661" height="615" fill="#F6F5F0"/><text x="0.0" y="14.0" font-size="7" fill="#5C6F66" text-anchor="start" font-weight="400" letter-spacing=".06em">LIKES POR PIEZA · MEDIANA DEL NICHO</text><text x="400.0" y="14.0" font-size="7" fill="#5C6F66" text-anchor="start" font-weight="400" letter-spacing=".06em">PRECIO DE LISTA · RANGO ENTRE REFERENTES</text><text x="356.0" y="24.0" font-size="6.5" fill="#5C6F66" text-anchor="end" font-weight="400">escala logarítmica</text><line x1="320.0" y1="42" x2="320.0" y2="581" stroke="#5C6F66" stroke-width="0.4" opacity=".5"/><text x="320.0" y="38.0" font-size="6.5" fill="#5C6F66" text-anchor="middle" font-weight="400">1</text><line x1="281.9" y1="42" x2="281.9" y2="581" stroke="#5C6F66" stroke-width="0.4" opacity=".5"/><text x="281.9" y="38.0" font-size="6.5" fill="#5C6F66" text-anchor="middle" font-weight="400">10</text><line x1="243.7" y1="42" x2="243.7" y2="581" stroke="#5C6F66" stroke-width="0.4" opacity=".5"/><text x="243.7" y="38.0" font-size="6.5" fill="#5C6F66" text-anchor="middle" font-weight="400">100</text><line x1="205.6" y1="42" x2="205.6" y2="581" stroke="#5C6F66" stroke-width="0.4" opacity=".5"/><text x="205.6" y="38.0" font-size="6.5" fill="#5C6F66" text-anchor="middle" font-weight="400">1.000</text><line x1="167.5" y1="42" x2="167.5" y2="581" stroke="#5C6F66" stroke-width="0.4" opacity=".5"/><text x="167.5" y="38.0" font-size="6.5" fill="#5C6F66" text-anchor="middle" font-weight="400">10.000</text><rect x="-5" y="58.8" width="666" height="22.0" fill="#1B6B45" opacity=".24"/><text x="0.0" y="72.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">01 · Morena</text><circle cx="160.0" cy="69.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="233.3" cy="69.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="165.3" cy="69.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="165.3" cy="69.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="72.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">11.413</text><line x1="426.6" y1="69.8" x2="466.5" y2="69.8" stroke="#5C6F66" stroke-width="1"/><line x1="426.6" y1="67.8" x2="426.6" y2="71.8" stroke="#5C6F66" stroke-width=".7"/><line x1="466.5" y1="67.8" x2="466.5" y2="71.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="429.4" cy="69.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="72.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$15,50</text><rect x="-5" y="83.8" width="666" height="22.0" fill="#1B6B45" opacity=".24"/><text x="0.0" y="97.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">02 · Gordita / curvy</text><circle cx="178.0" cy="94.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="156.0" cy="94.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="178.0" cy="94.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="97.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">5.305</text><line x1="422.8" y1="94.8" x2="447.5" y2="94.8" stroke="#5C6F66" stroke-width="1"/><line x1="422.8" y1="92.8" x2="422.8" y2="96.8" stroke="#5C6F66" stroke-width=".7"/><line x1="447.5" y1="92.8" x2="447.5" y2="96.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="438.0" cy="94.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="97.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$20</text><rect x="-5" y="108.8" width="666" height="22.0" fill="#1B6B45" opacity=".24"/><text x="0.0" y="122.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">03 · Trans femenina</text><circle cx="156.0" cy="119.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="182.7" cy="119.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="182.7" cy="119.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="122.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">3.998</text><line x1="419.0" y1="119.8" x2="495.0" y2="119.8" stroke="#5C6F66" stroke-width="1"/><line x1="419.0" y1="117.8" x2="419.0" y2="121.8" stroke="#5C6F66" stroke-width=".7"/><line x1="495.0" y1="117.8" x2="495.0" y2="121.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="438.0" cy="119.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="122.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$20</text><text x="0.0" y="147.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">04 · Fitness gimnasio</text><circle cx="156.0" cy="144.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="183.1" cy="144.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="202.5" cy="144.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="183.1" cy="144.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="147.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">3.902</text><line x1="419.9" y1="144.8" x2="428.5" y2="144.8" stroke="#5C6F66" stroke-width="1"/><line x1="419.9" y1="142.8" x2="419.9" y2="146.8" stroke="#5C6F66" stroke-width=".7"/><line x1="428.5" y1="142.8" x2="428.5" y2="146.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="419.9" cy="144.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="147.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$10,50</text><rect x="-5" y="158.8" width="666" height="22.0" fill="#1B6B45" opacity=".24"/><text x="0.0" y="172.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">05 · Tetonas</text><circle cx="157.7" cy="169.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="222.0" cy="169.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="189.9" cy="169.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="189.9" cy="169.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="172.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">2.581</text><line x1="409.5" y1="169.8" x2="430.4" y2="169.8" stroke="#5C6F66" stroke-width="1"/><line x1="409.5" y1="167.8" x2="409.5" y2="171.8" stroke="#5C6F66" stroke-width=".7"/><line x1="430.4" y1="167.8" x2="430.4" y2="171.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="411.4" cy="169.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="172.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$6</text><text x="0.0" y="197.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">06 · Fitness atleta</text><circle cx="166.4" cy="194.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="194.3" cy="194.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="227.9" cy="194.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="194.3" cy="194.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="197.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">1.974</text><line x1="419.0" y1="194.8" x2="428.5" y2="194.8" stroke="#5C6F66" stroke-width="1"/><line x1="419.0" y1="192.8" x2="419.0" y2="196.8" stroke="#5C6F66" stroke-width=".7"/><line x1="428.5" y1="192.8" x2="428.5" y2="196.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="422.8" cy="194.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="197.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$12</text><text x="0.0" y="222.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">07 · Musculoso</text><circle cx="156.0" cy="219.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="196.4" cy="219.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="196.4" cy="219.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="222.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">1.749</text><line x1="422.8" y1="219.8" x2="438.0" y2="219.8" stroke="#5C6F66" stroke-width="1"/><line x1="422.8" y1="217.8" x2="422.8" y2="221.8" stroke="#5C6F66" stroke-width=".7"/><line x1="438.0" y1="217.8" x2="438.0" y2="221.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="422.8" cy="219.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="222.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$12</text><text x="0.0" y="247.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">08 · Culonas</text><circle cx="197.6" cy="244.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="194.6" cy="244.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="197.0" cy="244.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="197.0" cy="244.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="247.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">1.685</text><line x1="419.0" y1="244.8" x2="428.5" y2="244.8" stroke="#5C6F66" stroke-width="1"/><line x1="419.0" y1="242.8" x2="419.0" y2="246.8" stroke="#5C6F66" stroke-width=".7"/><line x1="428.5" y1="242.8" x2="428.5" y2="246.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="419.0" cy="244.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="247.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$10</text><text x="0.0" y="272.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">09 · Trend lienzo</text><circle cx="202.5" cy="269.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="192.3" cy="269.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="254.6" cy="269.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="202.5" cy="269.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="272.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">1.207</text><line x1="400.0" y1="269.8" x2="419.0" y2="269.8" stroke="#5C6F66" stroke-width="1"/><line x1="400.0" y1="267.8" x2="400.0" y2="271.8" stroke="#5C6F66" stroke-width=".7"/><line x1="419.0" y1="267.8" x2="419.0" y2="271.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="400.0" cy="269.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="272.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$0</text><text x="0.0" y="297.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">10 · Anime / cosplay</text><circle cx="188.3" cy="294.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="203.9" cy="294.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="301.8" cy="294.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="203.9" cy="294.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="297.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">1.111</text><line x1="419.0" y1="294.8" x2="428.5" y2="294.8" stroke="#5C6F66" stroke-width="1"/><line x1="419.0" y1="292.8" x2="419.0" y2="296.8" stroke="#5C6F66" stroke-width=".7"/><line x1="428.5" y1="292.8" x2="428.5" y2="296.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="419.0" cy="294.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="297.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$9,99</text><text x="0.0" y="322.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">11 · Girl next door</text><circle cx="204.8" cy="319.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="192.0" cy="319.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="204.8" cy="319.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="322.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">1.052</text><line x1="423.8" y1="319.8" x2="438.0" y2="319.8" stroke="#5C6F66" stroke-width="1"/><line x1="423.8" y1="317.8" x2="423.8" y2="321.8" stroke="#5C6F66" stroke-width=".7"/><line x1="438.0" y1="317.8" x2="438.0" y2="321.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="423.8" cy="319.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="322.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$12,50</text><text x="0.0" y="347.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">12 · Luxury</text><circle cx="293.3" cy="344.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="167.6" cy="344.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="225.0" cy="344.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="225.0" cy="344.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="347.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">310</text><line x1="400.0" y1="344.8" x2="438.0" y2="344.8" stroke="#5C6F66" stroke-width="1"/><line x1="400.0" y1="342.8" x2="400.0" y2="346.8" stroke="#5C6F66" stroke-width=".7"/><line x1="438.0" y1="342.8" x2="438.0" y2="346.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="400.0" cy="344.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="347.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$0</text><text x="0.0" y="372.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">13 · Bear / oso</text><circle cx="258.9" cy="369.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="218.0" cy="369.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="228.2" cy="369.8" r="2.9" fill="#F6F5F0" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="372.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">256</text><line x1="415.2" y1="369.8" x2="419.0" y2="369.8" stroke="#5C6F66" stroke-width="1"/><line x1="415.2" y1="367.8" x2="415.2" y2="371.8" stroke="#5C6F66" stroke-width=".7"/><line x1="419.0" y1="367.8" x2="419.0" y2="371.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="417.1" cy="369.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="372.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$9</text><text x="0.0" y="397.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">14 · Gótica</text><circle cx="167.2" cy="394.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="243.2" cy="394.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="243.2" cy="394.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="397.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">103</text><line x1="428.5" y1="394.8" x2="438.0" y2="394.8" stroke="#5C6F66" stroke-width="1"/><line x1="428.5" y1="392.8" x2="428.5" y2="396.8" stroke="#5C6F66" stroke-width=".7"/><line x1="438.0" y1="392.8" x2="438.0" y2="396.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="428.5" cy="394.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="397.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$15</text><text x="0.0" y="422.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">15 · Twink</text><circle cx="171.2" cy="419.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="257.0" cy="419.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="257.0" cy="419.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="422.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">45</text><line x1="415.2" y1="419.8" x2="430.4" y2="419.8" stroke="#5C6F66" stroke-width="1"/><line x1="415.2" y1="417.8" x2="415.2" y2="421.8" stroke="#5C6F66" stroke-width=".7"/><line x1="430.4" y1="417.8" x2="430.4" y2="421.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="422.8" cy="419.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="422.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$12</text><text x="0.0" y="447.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">16 · Ladyboy</text><circle cx="258.9" cy="444.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="258.9" cy="444.8" r="2.9" fill="#F6F5F0" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="447.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">40</text><line x1="476.0" y1="444.8" x2="476.0" y2="444.8" stroke="#5C6F66" stroke-width="1"/><line x1="476.0" y1="442.8" x2="476.0" y2="446.8" stroke="#5C6F66" stroke-width=".7"/><line x1="476.0" y1="442.8" x2="476.0" y2="446.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="476.0" cy="444.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="447.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$39,99</text><rect x="-5" y="458.8" width="666" height="22.0" fill="#1B6B45" opacity=".24"/><text x="0.0" y="472.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">17 · Fitness coach</text><circle cx="258.5" cy="469.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="270.4" cy="469.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="263.7" cy="469.8" r="2.9" fill="#F6F5F0" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="472.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">30</text><line x1="400.0" y1="469.8" x2="400.0" y2="469.8" stroke="#5C6F66" stroke-width="1"/><line x1="400.0" y1="467.8" x2="400.0" y2="471.8" stroke="#5C6F66" stroke-width=".7"/><line x1="400.0" y1="467.8" x2="400.0" y2="471.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="400.0" cy="469.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="472.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$0</text><rect x="-5" y="483.8" width="666" height="22.0" fill="#1B6B45" opacity=".24"/><text x="0.0" y="497.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">18 · Shemale</text><circle cx="220.8" cy="494.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="263.7" cy="494.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="297.0" cy="494.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="263.7" cy="494.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="497.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">30</text><line x1="400.0" y1="494.8" x2="400.0" y2="494.8" stroke="#5C6F66" stroke-width="1"/><line x1="400.0" y1="492.8" x2="400.0" y2="496.8" stroke="#5C6F66" stroke-width=".7"/><line x1="400.0" y1="492.8" x2="400.0" y2="496.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="400.0" cy="494.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="497.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$0</text><text x="0.0" y="522.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">19 · Femboy</text><circle cx="192.7" cy="519.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="268.8" cy="519.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="268.8" cy="519.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="522.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">22</text><line x1="409.5" y1="519.8" x2="419.0" y2="519.8" stroke="#5C6F66" stroke-width="1"/><line x1="409.5" y1="517.8" x2="409.5" y2="521.8" stroke="#5C6F66" stroke-width=".7"/><line x1="419.0" y1="517.8" x2="419.0" y2="521.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="409.5" cy="519.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="522.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$4,99</text><text x="0.0" y="547.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">20 · Trend cocina</text><circle cx="290.3" cy="544.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="216.7" cy="544.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="293.3" cy="544.8" r="1.2" fill="#5C6F66" opacity=".5"/><circle cx="290.3" cy="544.8" r="2.9" fill="#0B1F16" stroke="#0B1F16" stroke-width="1.1"/><text x="356.0" y="547.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">6</text><line x1="419.0" y1="544.8" x2="423.2" y2="544.8" stroke="#5C6F66" stroke-width="1"/><line x1="419.0" y1="542.8" x2="419.0" y2="546.8" stroke="#5C6F66" stroke-width=".7"/><line x1="423.2" y1="542.8" x2="423.2" y2="546.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="419.0" cy="544.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="547.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$9,99</text><text x="0.0" y="572.8" font-size="7.4" fill="#0B1F16" text-anchor="start" font-weight="500">21 · Petite</text><circle cx="192.8" cy="569.8" r="1.2" fill="#5C6F66" opacity=".5"/><text x="356.0" y="572.8" font-size="7.2" fill="#0B1F16" text-anchor="end" font-weight="600">0</text><line x1="419.0" y1="569.8" x2="422.8" y2="569.8" stroke="#5C6F66" stroke-width="1"/><line x1="419.0" y1="567.8" x2="419.0" y2="571.8" stroke="#5C6F66" stroke-width=".7"/><line x1="422.8" y1="567.8" x2="422.8" y2="571.8" stroke="#5C6F66" stroke-width=".7"/><circle cx="419.0" cy="569.8" r="2.3" fill="#0B1F16"/><text x="598.0" y="572.8" font-size="6.9" fill="#0B1F16" text-anchor="start" font-weight="400">$9,98</text><line x1="400" y1="585" x2="590" y2="585" stroke="#5C6F66" stroke-width="0.5"/><line x1="400.0" y1="585" x2="400.0" y2="588" stroke="#5C6F66" stroke-width="0.6"/><text x="400.0" y="595.0" font-size="6.2" fill="#5C6F66" text-anchor="middle" font-weight="400">$0</text><line x1="447.5" y1="585" x2="447.5" y2="588" stroke="#5C6F66" stroke-width="0.6"/><text x="447.5" y="595.0" font-size="6.2" fill="#5C6F66" text-anchor="middle" font-weight="400">$25</text><line x1="495.0" y1="585" x2="495.0" y2="588" stroke="#5C6F66" stroke-width="0.6"/><text x="495.0" y="595.0" font-size="6.2" fill="#5C6F66" text-anchor="middle" font-weight="400">$50</text><line x1="542.5" y1="585" x2="542.5" y2="588" stroke="#5C6F66" stroke-width="0.6"/><text x="542.5" y="595.0" font-size="6.2" fill="#5C6F66" text-anchor="middle" font-weight="400">$75</text><line x1="590.0" y1="585" x2="590.0" y2="588" stroke="#5C6F66" stroke-width="0.6"/><text x="590.0" y="595.0" font-size="6.2" fill="#5C6F66" text-anchor="middle" font-weight="400">$100</text></svg></div></div><div class="franja"><div class="cuerpo"><div class="fila" style="margin-top:4mm">
+    <div class="col"><p class="nota">Punto negro: mediana de likes del nicho, calculada sobre sus referentes (máximo tres). Punto hueco: nicho con menos de tres referentes. Punto pequeño gris: cada referente por separado. Banda verde: los nichos que nombra la apuesta.</p></div>
+    <div class="margen"><p><b>r = +0,55</b> entre precio de lista y likes medianos, sobre 50 cuentas. Asociación en una foto, no efecto del precio.</p></div>
+  </div></div></div></section><section class="pagina"><div class="franja"><div class="cuerpo"><div class="fila"><div class="col">
+  <h2 class="sec"><span class="num">04 · </span>Cómo publican los referentes</h2>
+  <p class="entrada">Cuatro patrones se repiten en los 59 creadores. Ninguno consiste en publicar más.</p>
+
+  <div class="keep"><h3>El formato no decide</h3><p>La relación entre porcentaje de reels y mediana de likes es de −0,17 sobre 20 nichos: prácticamente ninguna. El promedio ronda el 46%, pero lo que informa es el extremo, con nichos al 83% y nichos al 17%.</p></div>
+  <p>Lo que hay que decidir es en qué nicho el reel es el formato que esa audiencia ya consume.</p>
+
+  <div class="keep"><h3>El negocio está en la pieza suelta</h3><p>103 de las 671 piezas se salen del patrón, y las más claras no están en los nichos grandes. <b>@yurgenis_of</b> (morena) tiene mediana de 188, seis outliers y una pieza de 19.163; <b>@danidarkan</b> (trend lienzo) pasa de 52 a 17.150; <b>@kundalini_neni</b> (trend cocina), en el nicho más débil del estudio, multiplica su mediana por quince.</p></div>
+  <p>El oficio de una agencia es identificar qué tienen esas piezas, no subir el volumen.</p>
+
+  <div class="keep"><h3>El precio acompaña, no produce</h3><p>La correlación es de 0,55 sobre 50 cuentas con mediana medible. Leída con prudencia: cobrar veinte dólares no agranda una cuenta y bajarla a cinco no la rescata.</p></div>
+  <p>Las cuentas de diez a quince dólares son las que tienen audiencia; las de treinta y cinco o más viven en nichos pequeños.</p>
+
+  <div class="keep"><h3>Se capta por directorio, no por red social</h3><p>Todos declaran Instagram y la mayoría suma X, pero el número de canales no predice nada: 802 de mediana con un canal, 371 con tres, 1.685 con cuatro, sin orden interno.</p></div>
+  <p>Lo que separa es la página gratis: 17 de los 59 (29%) la tienen, y ahí está el grupo con más suscriptores del estudio.</p>
+  <div class="mod n2"><p class="et">El caso que explica el modelo</p>
+    
+    <p><b>@cherrykath18</b> (petite) acumula 123.740 suscriptores con 0 de mediana en Instagram. <b>@mariapia.ts</b> (shemale) suma 30.615 gratis; <b>@indieonline</b> (trend lienzo), 8.877 y 2.236 de mediana. Los tres aparecen en directorios indexados.</p>
+  </div>
+</div><div class="margen"><b>Enlaces declarados</b><p>Lo que cada creador enlaza en su ficha de OnlyFans. Es una declaración, no rendimiento medido en esas plataformas.</p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 180" width="100%" style="max-width:208px;display:block;font-family:Inter, system-ui, -apple-system, 'Helvetica Neue', sans-serif"><rect width="208" height="180" fill="#F6F5F0"/><text x="0.0" y="12.0" font-size="6.5" fill="#5C6F66" text-anchor="start" font-weight="400" letter-spacing=".06em">ENLACES DECLARADOS</text><text x="0.0" y="24.0" font-size="6.5" fill="#5C6F66" text-anchor="start" font-weight="400">en la ficha de OnlyFans</text><text x="0.0" y="53.3" font-size="6.8" fill="#0B1F16" text-anchor="start" font-weight="400">IG + X</text><rect x="118" y="48.0" width="64.0" height="5" fill="#0B1F16"/><text x="208.0" y="53.3" font-size="6.8" fill="#0B1F16" text-anchor="end" font-weight="400">16</text><text x="0.0" y="68.3" font-size="6.8" fill="#0B1F16" text-anchor="start" font-weight="400">IG</text><rect x="118" y="63.0" width="48.0" height="5" fill="#0B1F16"/><text x="208.0" y="68.3" font-size="6.8" fill="#0B1F16" text-anchor="end" font-weight="400">12</text><text x="0.0" y="83.3" font-size="6.8" fill="#0B1F16" text-anchor="start" font-weight="400">IG + TikTok + X + web</text><rect x="118" y="78.0" width="44.0" height="5" fill="#0B1F16"/><text x="208.0" y="83.3" font-size="6.8" fill="#0B1F16" text-anchor="end" font-weight="400">11</text><text x="0.0" y="98.3" font-size="6.8" fill="#0B1F16" text-anchor="start" font-weight="400">IG + X + web</text><rect x="118" y="93.0" width="28.0" height="5" fill="#0B1F16"/><text x="208.0" y="98.3" font-size="6.8" fill="#0B1F16" text-anchor="end" font-weight="400">7</text><text x="0.0" y="113.3" font-size="6.8" fill="#0B1F16" text-anchor="start" font-weight="400">IG + TikTok + X</text><rect x="118" y="108.0" width="20.0" height="5" fill="#0B1F16"/><text x="208.0" y="113.3" font-size="6.8" fill="#0B1F16" text-anchor="end" font-weight="400">5</text><text x="0.0" y="128.3" font-size="6.8" fill="#0B1F16" text-anchor="start" font-weight="400">IG + web</text><rect x="118" y="123.0" width="16.0" height="5" fill="#0B1F16"/><text x="208.0" y="128.3" font-size="6.8" fill="#0B1F16" text-anchor="end" font-weight="400">4</text><text x="0.0" y="143.3" font-size="6.8" fill="#0B1F16" text-anchor="start" font-weight="400">IG + TikTok + web</text><rect x="118" y="138.0" width="12.0" height="5" fill="#0B1F16"/><text x="208.0" y="143.3" font-size="6.8" fill="#0B1F16" text-anchor="end" font-weight="400">3</text><text x="0.0" y="158.3" font-size="6.8" fill="#0B1F16" text-anchor="start" font-weight="400">IG + TikTok</text><rect x="118" y="153.0" width="4.0" height="5" fill="#0B1F16"/><text x="208.0" y="158.3" font-size="6.8" fill="#0B1F16" text-anchor="end" font-weight="400">1</text></svg></div><p class="nota">Fuente: censo propio sobre OnlyFans, corte 9 de diciembre de 2026. Muestra: 59 creadores medidos en Instagram.</p></div></div></div></section><section class="bloque"><div class="franja"><div class="cuerpo"><div class="opener"><h2 class="sec"><span class="num">05 · </span>Dónde está el hueco</h2><p class="entrada">El hueco no está en el nicho que nadie hace: está en el nicho que rinde y se gestiona mal.</p></div><section class="pagina">
+  <div class="keep"><h3>Quién cobra y quién no</h3><p>Cuarenta y dos de los cincuenta y nueve referentes tienen precio de lista mayor que cero. Los diecisiete restantes operan con suscripción gratuita y venden por otra vía: mensajes, contenido suelto o la propia página gratis como imán. El gráfico cuenta cuántos de los medidos en cada nicho cobran.</p></div>
+  <div class="ancho" style="margin-top:3mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 661 592" width="100%" style="max-width:661px;display:block;font-family:Inter, system-ui, -apple-system, 'Helvetica Neue', sans-serif"><rect width="661" height="592" fill="#F6F5F0"/><text x="0.0" y="14.0" font-size="7" fill="#5C6F66" text-anchor="start" font-weight="400" letter-spacing=".06em">CUENTAS DE PAGO · % DE LAS LEGIBLES DEL NICHO</text><text x="589.0" y="14.0" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">n</text><text x="621.0" y="14.0" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">GRATIS</text><text x="0.0" y="72.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Ladyboy</text><rect x="190" y="61.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="72.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="72.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">1</text><text x="0.0" y="96.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Bear / oso</text><rect x="190" y="85.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="96.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="96.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">2</text><text x="0.0" y="120.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Twink</text><rect x="190" y="109.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="120.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="120.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="0.0" y="144.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Morena</text><rect x="190" y="133.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="144.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="144.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="0.0" y="168.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Musculoso</text><rect x="190" y="157.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="168.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="168.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="0.0" y="192.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Fitness atleta</text><rect x="190" y="181.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="192.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="192.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="0.0" y="216.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Tetonas</text><rect x="190" y="205.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="216.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="216.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="0.0" y="240.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Trans femenina</text><rect x="190" y="229.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="240.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="240.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="0.0" y="264.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Gordita / curvy</text><rect x="190" y="253.0" width="311.0" height="8.2" fill="#0B1F16"/><text x="506.0" y="264.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">100%</text><text x="589.0" y="264.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="0.0" y="288.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Trend cocina</text><rect x="190" y="277.0" width="207.3" height="8.2" fill="#0B1F16"/><text x="402.3" y="288.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">67%</text><text x="589.0" y="288.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="288.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">33%</text><text x="0.0" y="312.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Femboy</text><rect x="190" y="301.0" width="207.3" height="8.2" fill="#0B1F16"/><text x="402.3" y="312.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">67%</text><text x="589.0" y="312.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="312.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">33%</text><text x="0.0" y="336.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Girl next door</text><rect x="190" y="325.0" width="207.3" height="8.2" fill="#0B1F16"/><text x="402.3" y="336.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">67%</text><text x="589.0" y="336.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="336.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">33%</text><text x="0.0" y="360.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Fitness gimnasio</text><rect x="190" y="349.0" width="207.3" height="8.2" fill="#0B1F16"/><text x="402.3" y="360.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">67%</text><text x="589.0" y="360.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="360.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">33%</text><text x="0.0" y="384.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Petite</text><rect x="190" y="373.0" width="207.3" height="8.2" fill="#0B1F16"/><text x="402.3" y="384.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">67%</text><text x="589.0" y="384.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="384.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">33%</text><text x="0.0" y="408.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Gótica</text><rect x="190" y="397.0" width="207.3" height="8.2" fill="#0B1F16"/><text x="402.3" y="408.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">67%</text><text x="589.0" y="408.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="408.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">33%</text><text x="0.0" y="432.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Anime / cosplay</text><rect x="190" y="421.0" width="207.3" height="8.2" fill="#0B1F16"/><text x="402.3" y="432.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">67%</text><text x="589.0" y="432.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="432.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">33%</text><text x="0.0" y="456.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Culonas</text><rect x="190" y="445.0" width="207.3" height="8.2" fill="#0B1F16"/><text x="402.3" y="456.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">67%</text><text x="589.0" y="456.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="456.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">33%</text><text x="0.0" y="480.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Trend lienzo</text><rect x="190" y="469.0" width="103.7" height="8.2" fill="#0B1F16"/><text x="298.7" y="480.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">33%</text><text x="589.0" y="480.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="480.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">67%</text><text x="0.0" y="504.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Luxury</text><rect x="190" y="493.0" width="103.7" height="8.2" fill="#0B1F16"/><text x="298.7" y="504.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">33%</text><text x="589.0" y="504.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="504.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">67%</text><text x="0.0" y="528.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Fitness coach</text><rect x="190" y="517.0" width="0.0" height="8.2" fill="#0B1F16"/><text x="195.0" y="528.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">0%</text><text x="589.0" y="528.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">2</text><text x="621.0" y="528.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">100%</text><text x="0.0" y="552.9" font-size="8" fill="#0B1F16" text-anchor="start" font-weight="400">Shemale</text><rect x="190" y="541.0" width="0.0" height="8.2" fill="#0B1F16"/><text x="195.0" y="552.9" font-size="7" fill="#0B1F16" text-anchor="start" font-weight="400">0%</text><text x="589.0" y="552.9" font-size="7" fill="#5C6F66" text-anchor="middle" font-weight="400">3</text><text x="621.0" y="552.9" font-size="7" fill="#5C6F66" text-anchor="end" font-weight="400">100%</text></svg></div>
+  <p class="nota">Barra oscura: proporción de cuentas con precio de lista mayor que cero dentro de las legibles del nicho. La columna n es el número de referentes medidos en ese nicho. «Gratis» es la proporción que no cobra suscripción.</p>
+</section><div class="keep"><h3>Alcance alto, operación amateur</h3><p>Morena, gordita y trans femenina rinden entre 3.998 y 11.413 de mediana.</p></div><p>En los tres, los referentes que encontramos son cuentas personales: sin calendario, sin PPV estructurado, con precios que van de diez a cincuenta dólares dentro del mismo nicho. Eso es exactamente el perfil que una agencia puede mejorar sin cambiar de mercado: la audiencia ya está validada y la operación no.</p><div class="keep"><h3>El hueco del precio</h3><p>El mercado se concentra en diez y quince dólares. Los nichos de alcance alto cobran una mediana de quince a veinte, y el rango dentro de un mismo nicho es enorme: trans femenina va de diez a cincuenta.</p></div><p>Ahí hay margen de reposicionamiento sin tocar el contenido: mismo nicho, misma audiencia, precio mejor construido.</p><div class="keep"><h3>El hueco de precio, nicho por nicho</h3>
+  <table class="mini3">
+    <thead><tr><th>Nicho</th><th class="r">Rango dentro del nicho</th><th class="r">Mediana</th></tr></thead>
+    <tbody><tr><td class="nm">Morena</td><td class="r">$13,99 – $35</td><td class="r dim">$15,50</td></tr>
+<tr><td class="nm">Gordita / curvy</td><td class="r">$12 – $25</td><td class="r dim">$20</td></tr>
+<tr><td class="nm">Trans femenina</td><td class="r">$10 – $50</td><td class="r dim">$20</td></tr>
+<tr><td class="nm">Fitness gimnasio</td><td class="r">gratis – $14,99</td><td class="r dim">$10,50</td></tr>
+<tr><td class="nm">Tetonas</td><td class="r">$4,99 – $16</td><td class="r dim">$6</td></tr>
+<tr><td class="nm">Fitness atleta</td><td class="r">$10 – $15</td><td class="r dim">$12</td></tr>
+<tr><td class="nm">Musculoso</td><td class="r">$12 – $19,99</td><td class="r dim">$12</td></tr>
+<tr><td class="nm">Culonas</td><td class="r">gratis – $15</td><td class="r dim">$10</td></tr>
+<tr><td class="nm">Trend lienzo</td><td class="r">gratis – $10</td><td class="r dim">gratis</td></tr>
+<tr><td class="nm">Anime / cosplay</td><td class="r">gratis – $15</td><td class="r dim">$9,99</td></tr>
+<tr><td class="nm">Girl next door</td><td class="r">gratis – $20</td><td class="r dim">$12,50</td></tr>
+<tr><td class="nm">Luxury</td><td class="r">gratis – $20</td><td class="r dim">gratis</td></tr>
+<tr><td class="nm">Bear / oso</td><td class="r">$8 – $10</td><td class="r dim">$9</td></tr>
+<tr><td class="nm">Gótica</td><td class="r">gratis – $19,99</td><td class="r dim">$15</td></tr>
+<tr><td class="nm">Twink</td><td class="r">$7,99 – $15,99</td><td class="r dim">$12</td></tr>
+<tr><td class="nm">Ladyboy</td><td class="r">$39,99</td><td class="r dim">$39,99</td></tr>
+<tr><td class="nm">Fitness coach</td><td class="r">gratis</td><td class="r dim">gratis</td></tr>
+<tr><td class="nm">Shemale</td><td class="r">gratis</td><td class="r dim">gratis</td></tr>
+<tr><td class="nm">Femboy</td><td class="r">gratis – $10</td><td class="r dim">$4,99</td></tr>
+<tr><td class="nm">Trend cocina</td><td class="r">gratis – $12,21</td><td class="r dim">$9,99</td></tr>
+<tr><td class="nm">Petite</td><td class="r">gratis – $12</td><td class="r dim">$9,98</td></tr></tbody>
+  </table>
+  
+
+  <h3>El hueco de canal</h3><p>12 de los 59 declaran solo Instagram. Ninguno de los que sostiene el negocio con página gratis depende de esa red. Una operación que combine Instagram para el descubrimiento, directorio para la conversión y una página gratis como puerta no compite con estos creadores: compite con un modelo que ellos no están usando.</p></div><div class="keep"><h3>El hueco de idioma y geografía</h3><p>El censo es argentino y colombiano, con México y Venezuela detrás. Brasil no aparece: su mercado se organiza en portugués. Para una agencia con operación en español, eso es un límite y una protección a la vez: el nicho latino está desatendido por los grandes operadores globales, que producen en inglés.</p></div><div class="mod n3"><p class="et">Lo que el hueco no incluye</p><p>No se identificó ningún nicho vacío: los veintiuno tienen oferta. La oportunidad no es la ausencia de competencia, es la diferencia entre lo que rinde el nicho y cómo lo opera quien está dentro.</p></div></div></div></section><section class="bloque"><div class="franja"><div class="cuerpo"><div class="opener"><h2 class="sec"><span class="num">06 · </span>Qué haría con esto</h2><p class="entrada">Cinco decisiones, en orden. Las tres primeras son de portafolio; las dos últimas, de método.</p></div><div class="reco">
+    <div class="rn">01</div>
+    <div class="keep"><h3>Entrar por morena, gordita y trans femenina</h3><p>Son los tres nichos donde el alcance ya está probado y la operación es amateur. Morena no tiene competencia cerca; gordita rinde el doble que fitness con la mitad de profesionalización; trans femenina tiene el rango de precio más ancho del estudio, que es donde una agencia puede trabajar el reposicionamiento.</p></div>
+  </div><div class="reco">
+    <div class="rn">02</div>
+    <div class="keep"><h3>Operar dos cuentas de volumen con página gratis</h3><p>Shemale y fitness coach son los dos nichos donde todos los referentes cobran cero y aun así sostienen cuentas de miles de suscriptores. El modelo no es la suscripción: es la página gratis como puerta y la venta directa dentro. Requiere otra operación, con más chat, más PPV y más retención, y por eso es donde una agencia aporta más.</p></div>
+  </div><div class="reco">
+    <div class="rn">03</div>
+    <div class="keep"><h3>Usar tetonas como banco de pruebas de formato</h3><p>83% de reels y el precio de entrada más bajo. Es el nicho donde probar formatos cuesta menos y el resultado se lee rápido, y sirve para llevar el aprendizaje a los nichos de precio alto.</p></div>
+  </div><div class="reco">
+    <div class="rn">04</div>
+    <div class="keep"><h3>Medir antes de prometer</h3><p>Antes de firmar, pedir dos cosas a cada candidata: capturas de suscriptores y facturación de los últimos noventa días. El contador público solo se ve en páginas gratis, así que en las de pago la única fuente es la propia creadora. Y medir treinta piezas, no diez: con once la mediana se mueve demasiado.</p></div>
+  </div><div class="reco">
+    <div class="rn">05</div>
+    <div class="keep"><h3>Construir el canal, no solo la cuenta</h3><p>Instagram para descubrimiento, directorio para conversión, página gratis como puerta. Es el modelo que sostiene a las cuentas sin audiencia social de este estudio, y es el que no depende de que Meta decida recomendar o no recomendar a una creadora de contenido adulto.</p></div>
+  </div><h3>Los primeros noventa días, en orden</h3></div></div><div class="franja-full"><table class="keep plan">
+    <thead><tr><th>Tramo</th><th>Qué se hace</th><th>Con qué dato se decide seguir</th></tr></thead>
+    <tbody>
+      <tr><td class="nm">Días 1 a 30</td><td>Firmar dos cuentas de morena o gordita con audiencia probada y operación amateur.
+      Reconstruir precio y PPV sobre lo que ya facturan.</td>
+      <td>Facturación de los últimos noventa días, captura de suscriptores y las treinta piezas mejor rendidas.</td></tr>
+      <tr><td class="nm">Días 31 a 60</td><td>Abrir una página gratis en shemale o fitness coach como puerta, con venta directa estructurada.
+      Medir conversión de gratis a compra.</td>
+      <td>Compradores por cada mil suscriptores gratis, y ticket medio por conversación.</td></tr>
+      <tr><td class="nm">Días 61 a 90</td><td>Llevar el aprendizaje de tetonas en formato y precio bajo a una cuenta de nicho alto.
+      Probar reposicionamiento de precio en trans femenina.</td>
+      <td>Variación de mediana antes y después con treinta piezas, no con once.</td></tr>
+    </tbody>
+  </table></div><div class="franja"><div class="cuerpo"><div class="mod n3"><p class="et">El riesgo que hay que poner sobre la mesa</p><p>La muestra es de tres creadores por nicho, once o doce piezas cada uno, y una sola red social medida. Sirve para ordenar el mercado y descartar apuestas, no para pronosticar facturación. Cualquier número de ingresos que se derive de aquí sería una extrapolación, no un dato.</p></div></div></div></section><section class="bloque"><div class="franja"><div class="cuerpo"><div class="opener"><h2 class="sec"><span class="num">07 · </span>Método y fuentes</h2>
+
+  <div class="keep"><h3>De dónde salen los datos</h3><p>El censo se armó con directorios públicos de OnlyFans y búsqueda por nicho, y se verificó perfil por perfil contra la ficha real de la plataforma: 1.934 candidatos, 1.296 fichas consultadas, 1.221 perfiles legibles.</p></div><p>La medición de contenido se hizo sobre la primera página del Instagram público de cada creador, entre once y doce piezas, con un servicio de lectura de Instagram. Todos los referentes se verificaron vivos en OnlyFans el 9 de diciembre de 2026.</p>
+
+  <h3>La regla de selección, completa</h3>
+  <p>Un referente entra si cumple las tres condiciones: perfil vivo en OnlyFans con actividad en los últimos sesenta días; nicho declarado por el propio creador en su ficha o en su bio; y cuenta de Instagram legible. Dentro de cada nicho se asignan tres cupos: <b>techo</b> (el que más rinde), <b>replicable</b> (el que está en la mediana) y <b>emergente</b> (el de alta reciente con tracción). Una persona no puede ocupar dos nichos. Los nichos de tendencia exigen que el creador lo diga en su bio, para no llenarlos con cuentas de fitness.</p>
+
+  <div class="keep"><h3>Qué fuente sostiene cada dato</h3>
+  <table class="glos keep">
+    <tr><th>Existencia y estado</th><td>Ficha pública de OnlyFans de cada candidato, consultada perfil por perfil.</td></tr>
+    <tr><th>Nicho</th><td>Lo que el propio creador declara en su ficha o en su bio. Nunca una etiqueta de directorio.</td></tr>
+    <tr><th>Precio y suscriptores</th><td>Campos públicos de la ficha. El contador de suscriptores solo aparece en algunas cuentas, casi siempre gratis.</td></tr>
+    <tr><th>Rendimiento social</th><td>Primera página del Instagram público: once o doce piezas, likes y tipo de publicación.</td></tr>
+    <tr><th>País</th><td>Lo que el perfil declara como ubicación en su ficha pública. No verificado.</td></tr>
+    <tr><th>Canales</th><td>Enlaces declarados en la ficha de OnlyFans: Instagram, X, TikTok, web, Telegram.</td></tr>
+  </table>
+
+  <h3>Glosario</h3>
+  <table class="glos keep">
+    <tr><th>Mediana</th><td>El valor central de las piezas de una cuenta. Se usa en lugar del promedio porque una sola pieza viral lo distorsiona.</td></tr>
+    <tr><th>Outlier</th><td>Pieza que duplica o más la mediana de su propia cuenta. Se cuenta por cuenta, nunca contra el mercado.</td></tr>
+    <tr><th>Cupo techo</th><td>El referente con más alcance del nicho: marca el límite de lo que se puede conseguir.</td></tr>
+    <tr><th>Cupo replicable</th><td>El que está en la mediana del nicho: marca lo que es normal conseguir.</td></tr>
+    <tr><th>Cupo emergente</th><td>Cuenta de alta reciente con tracción: marca hacia dónde se mueve el nicho.</td></tr>
+    <tr><th>PPV</th><td>Contenido de pago por mensaje privado. Es la venta directa que sostiene a las cuentas gratis.</td></tr>
+    <tr><th>Página gratis</th><td>Cuenta sin costo de suscripción, que monetiza por venta directa y gana visibilidad en el buscador de la plataforma.</td></tr>
+  </table>
+
+  <h3>Qué mediríamos si esto siguiera</h3><p>Tres cosas, en orden de utilidad y de costo.</p></div><p>Primero, seguidores y tasa de interacción: hoy no se pueden obtener y son lo que permitiría comparar cuentas de tamaño distinto. Segundo, X y TikTok de los creadores que ya están en la muestra: es la mitad del embudo de captación que aquí solo se declara. Tercero, retención y ticket medio, que solo se consiguen con acceso a la cuenta o con la facturación que aporte la propia creadora.</p>
+
+  
+</section></div></div></section><section class="bloque"><div class="franja"><div class="cuerpo"><h2 class="sec"><span class="num">08 · </span>Los límites de esta investigación</h2><p class="entrada">Un informe con cifras se juzga por lo que no dice. Aquí van los huecos de la evidencia, uno por uno: qué no se pudo medir, por qué, qué conclusión toca y qué haría falta para cerrarlo.</p><p class="rotulo">Tabla 1 · los nueve límites del estudio</p></div></div><div class="franja-full"><table class="limites-tabla">
+    <thead><tr><th>Límite</th><th>Por qué existe</th><th>Qué conclusión toca</th><th>Cómo se cierra</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="nm">Once o doce piezas por cuenta</td>
+        <td>La ficha pública de Instagram entrega una página y no deja paginar hacia atrás.</td>
+        <td>La mediana de cada cuenta y los outliers. Con más piezas la mediana se mueve puntos, no de orden.</td>
+        <td>Leer treinta piezas por cuenta con una herramienta que pagine.</td>
+      </tr>
+      <tr>
+        <td class="nm">Sin seguidores ni tasa de interacción</td>
+        <td>Ni la ficha pública de OnlyFans ni la de Instagram los exponen a la lectura que usamos.</td>
+        <td>No se puede comparar cuentas de tamaño distinto ni calcular alcance por seguidor. El ranking se apoya en la mediana, no en el tamaño.</td>
+        <td>Acceso a la cuenta o a una herramienta con seguidores; declararlo como dato de la creadora, no medido.</td>
+      </tr>
+      <tr>
+        <td class="nm">Una sola red medida</td>
+        <td>Solo se midió Instagram. X, TikTok y Telegram se leyeron como enlace declarado en la ficha, sin rendimiento.</td>
+        <td>Todo el apartado de captación: el peso real de cada canal queda como hipótesis, no como medición.</td>
+        <td>Medir followers y frecuencia en las otras redes de los mismos 59 creadores.</td>
+      </tr>
+      <tr>
+        <td class="nm">Nueve cuentas con Instagram dormido</td>
+        <td>Declaran Instagram pero la cuenta no publica o es privada: mediana cero por ausencia, no por fracaso.</td>
+        <td>Baja la mediana de su nicho. Petite en cero es el caso extremo y no significa que el nicho esté muerto.</td>
+        <td>Cambiar la unidad de medida en esos casos: suscriptores o facturación, no likes.</td>
+      </tr>
+      <tr>
+        <td class="nm">Tres nichos incompletos</td>
+        <td>Ladyboy uno de tres, bear dos de tres, fitness coach dos de tres: se agotaron los candidatos con Instagram legible.</td>
+        <td>La comparación de esos tres nichos con el resto. Se marcan en todas las tablas para no leerlos como equivalentes.</td>
+        <td>Ampliar la búsqueda a otros mercados hispanohablantes o aceptar la muestra de dos.</td>
+      </tr>
+      <tr>
+        <td class="nm">Precio como foto y con promociones</td>
+        <td>El precio de OnlyFans cambia por campaña; el corte es del 9 de diciembre de 2026 y puede haber descuento activo.</td>
+        <td>Toda lectura de precio. Por eso se informa la mediana y el rango, no un precio único por creador.</td>
+        <td>Repetir el corte en tres fechas y quedarse con la mediana de las tres.</td>
+      </tr>
+      <tr>
+        <td class="nm">Suscriptores visibles solo en páginas gratis</td>
+        <td>El contador se publica en 125 de 1.221 perfiles y, en la muestra, solo en cuentas sin costo.</td>
+        <td>El tamaño de las cuentas de pago no está medido en ningún caso: solo se conoce el de las gratis.</td>
+        <td>Pedir captura de suscriptores a la creadora antes de firmar.</td>
+      </tr>
+      <tr>
+        <td class="nm">Descubrimiento por directorios</td>
+        <td>El censo nace de directorios públicos y búsqueda por etiqueta: quien no está listado ahí no pudo entrar.</td>
+        <td>El universo del estudio es «visible en directorios», no todo OnlyFans. Es el sesgo más serio del informe.</td>
+        <td>Muestreo por búsqueda interna de la plataforma y por referidos, no por directorio.</td>
+      </tr>
+      <tr>
+        <td class="nm">Nicho declarado por el creador</td>
+        <td>La regla exige que el nicho lo diga el propio creador en su ficha o bio, no una etiqueta de tercero.</td>
+        <td>Si una creadora se describe mal, el nicho se contamina. La regla reduce el ruido; no lo elimina.</td>
+        <td>Verificar con una muestra de piezas de cada cuenta si el contenido coincide con lo declarado.</td>
+      </tr>
+    </tbody>
+  </table></div><div class="franja"><div class="cuerpo"><h3>Qué no invalidan estos límites</h3><p>Las diferencias de orden de magnitud entre nichos aguantan cualquier ajuste de muestra: entre una mediana de 11.413 y una de 6 no hay corrección de once a treinta piezas que cambie la conclusión. Tampoco se cae que el formato no prediga el alcance, ni que la página gratis funcione como canal de captación, ni la estructura de precio en dos escalones. Eso es lo que el informe afirma con más firmeza, y es justo lo que menos depende de los huecos de arriba.</p><div class="keep"><h3>Qué haría falta para que esto fuera definitivo</h3><p>Cuatro cosas, en orden de impacto.</p></div><p>Facturación de los últimos noventa días por creadora, que convierte el alcance en dinero. Treinta piezas por cuenta en lugar de once, que estabiliza las medianas. Seguidores y rendimiento en X y TikTok, que cierra la mitad del embudo de captación. Y un segundo corte a noventa días, que separa tendencia de foto.</p><p>Con eso el estudio dejaría de ser un mapa y pasaría a ser un pronóstico; hoy es un mapa, y se presenta como tal.</p></div></div></section><section class="pagina"><div class="franja"><div class="cuerpo"><h2 class="sec"><span class="num">09 · </span>Las veintiún fichas</h2><p class="entrada">Una ficha por nicho, en el mismo orden que el mapa y la doble central. Cada una muestra los cupos con su cuenta, su precio, sus piezas medidas y sus likes medianos.</p><div class="nicard">
+  <div class="cab"><div><div class="nn">01 · Morena</div>
+    <div class="fam">Morena, brunette o morocha · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">11.413<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@gigardez</td><td class="r">$15,50</td><td class="r">12</td><td class="r">15.735</td><td class="r">1</td></tr><tr><td>replicable</td><td>@yurgenis_of</td><td class="r">$35,00</td><td class="r">12</td><td class="r">188</td><td class="r">6</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">El techo del estudio. Ninguna de las tres cuentas hace nada sofisticado: publican, venden y cobran quince dólares de mediana. Eso, exactamente eso, es la oportunidad.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">02 · Gordita / curvy</div>
+    <div class="fam">Gordita / curvy · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">5.305<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@dahyn11</td><td class="r">$20,00</td><td class="r">12</td><td class="r">5.305</td><td class="r">2</td></tr><tr><td>replicable</td><td>@dianaestrada</td><td class="r">$25,00</td><td class="r">12</td><td class="r">33.253</td><td class="r">3</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">Rinde el doble que fitness gimnasio con la mitad de producción. El prejuicio de la industria es el margen.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">03 · Trans femenina</div>
+    <div class="fam">Trans femenina adulta · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">3.998<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@theycallmemami</td><td class="r">$20,00</td><td class="r">12</td><td class="r">no medido</td><td class="r">0</td></tr><tr><td>replicable</td><td>@isofigirl</td><td class="r">$10,00</td><td class="r">12</td><td class="r">23.763</td><td class="r">1</td></tr><tr><td>emergente</td><td>@luisaf.garcia</td><td class="r">$50,00</td><td class="r">12</td><td class="r">3.998</td><td class="r">3</td></tr></tbody></table>
+  <p class="nota">Alcance alto con el rango de precio más ancho del estudio, de diez a cincuenta dólares. Ahí cabe reposicionamiento sin tocar el contenido.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">04 · Fitness gimnasio</div>
+    <div class="fam">Fitness vertiente chica de gym casual · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">3.902<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@danielafainus</td><td class="r">$14,99</td><td class="r">12</td><td class="r">46.754</td><td class="r">1</td></tr><tr><td>replicable</td><td>@facuvortex</td><td class="r">$10,50</td><td class="r">12</td><td class="r">3.902</td><td class="r">1</td></tr><tr><td>emergente</td><td>@jadeee_x</td><td class="r">gratis</td><td class="r">12</td><td class="r">1.205</td><td class="r">4</td></tr></tbody></table>
+  <p class="nota">El único de los cuatro de arriba con operación sistemática y precio bajo. Entrar aquí compite con profesionales, no con aficionadas.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">05 · Tetonas</div>
+    <div class="fam">Tetonas · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">2.581<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@karelyruizoficial</td><td class="r">$16,00</td><td class="r">12</td><td class="r">18.092</td><td class="r">3</td></tr><tr><td>replicable</td><td>@karolteengdl</td><td class="r">$6,00</td><td class="r">12</td><td class="r">371</td><td class="r">3</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">El nicho del reel: 83% del contenido medido. El precio de entrada más bajo del cuadro. Sirve de campo de pruebas, no de negocio principal.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">06 · Fitness atleta</div>
+    <div class="fam">Fitness vertiente atleta competitiva · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">1.974<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@ashleycarolina</td><td class="r">$15,00</td><td class="r">12</td><td class="r">10.662</td><td class="r">0</td></tr><tr><td>replicable</td><td>@mysweetapple</td><td class="r">$12,00</td><td class="r">12</td><td class="r">1.974</td><td class="r">2</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">La misma lógica que gimnasio con menos volumen y precio más alto. El vecino natural si el gimnasio se satura.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">07 · Musculoso</div>
+    <div class="fam">Musculoso; arquetipo tipo Kito: apariencia fuerte y rol pasivo · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">1.749<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@matiasochoa02</td><td class="r">$19,99</td><td class="r">12</td><td class="r">21.350</td><td class="r">1</td></tr><tr><td>replicable</td><td>@jahp1998</td><td class="r">$12,00</td><td class="r">1</td><td class="r">no medido</td><td class="r">0</td></tr><tr><td>emergente</td><td>@romariolopezcx</td><td class="r">$12,00</td><td class="r">12</td><td class="r">1.749</td><td class="r">2</td></tr></tbody></table>
+  <p class="nota">Público masculino gay y el porcentaje de reels más bajo del estudio, 19%. La prueba de que el formato dominante depende de la audiencia.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">08 · Culonas</div>
+    <div class="fam">Culonas · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">1.685<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@terezzalove</td><td class="r">gratis</td><td class="r">12</td><td class="r">1.622</td><td class="r">2</td></tr><tr><td>replicable</td><td>@joselisjohana</td><td class="r">$10,00</td><td class="r">12</td><td class="r">1.939</td><td class="r">4</td></tr><tr><td>emergente</td><td>@soydalmartinez</td><td class="r">$15,00</td><td class="r">12</td><td class="r">1.685</td><td class="r">1</td></tr></tbody></table>
+  <p class="nota">Mediana sólida con precio contenido, diez dólares. Es el nicho donde el precio bajo y el alcance conviven sin conflicto.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">09 · Trend lienzo</div>
+    <div class="fam">Creadoras que pintan lienzos · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">1.207<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@xmiranda99</td><td class="r">gratis</td><td class="r">12</td><td class="r">1.207</td><td class="r">2</td></tr><tr><td>replicable</td><td>@indieonline</td><td class="r">gratis</td><td class="r">12</td><td class="r">2.236</td><td class="r">2</td></tr><tr><td>emergente</td><td>@danidarkan</td><td class="r">$10,00</td><td class="r">12</td><td class="r">52</td><td class="r">4</td></tr></tbody></table>
+  <p class="nota">Nicho de formato: pintura y bodypaint. Parejo arriba, frágil abajo, con una tercera cuenta en 52 de mediana. Depende de una sola idea.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">10 · Anime / cosplay</div>
+    <div class="fam">Anime y cosplay · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">1.111<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@marcelaamq</td><td class="r">$15,00</td><td class="r">12</td><td class="r">2.847</td><td class="r">1</td></tr><tr><td>replicable</td><td>@manekiso03</td><td class="r">$9,99</td><td class="r">12</td><td class="r">1.111</td><td class="r">0</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">Cosplay con mil cien de mediana y precio de nueve dólares. Público joven y contenido que circula fuera de la plataforma.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">11 · Girl next door</div>
+    <div class="fam">Chica de al lado · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">1.052<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@isabellatorres03</td><td class="r">gratis</td><td class="r">12</td><td class="r">no medido</td><td class="r">0</td></tr><tr><td>replicable</td><td>@sofiafajardo01</td><td class="r">$12,50</td><td class="r">7</td><td class="r">1.052</td><td class="r">2</td></tr><tr><td>emergente</td><td>@florrprovenzano</td><td class="r">$20,00</td><td class="r">12</td><td class="r">2.272</td><td class="r">5</td></tr></tbody></table>
+  <p class="nota">Nicho medio con el cupo emergente más activo: cinco outliers en once piezas. Es donde lo personal rinde más que el físico.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">12 · Luxury</div>
+    <div class="fam">Luxury / alto valor · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">310<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@i_am_freya</td><td class="r">gratis</td><td class="r">12</td><td class="r">5</td><td class="r">1</td></tr><tr><td>replicable</td><td>@death_cannibal</td><td class="r">$20,00</td><td class="r">12</td><td class="r">9.913</td><td class="r">1</td></tr><tr><td>emergente</td><td>@charlie_free</td><td class="r">gratis</td><td class="r">12</td><td class="r">310</td><td class="r">1</td></tr></tbody></table>
+  <p class="nota">Todos los referentes cobran cero y la mediana es de 310. El nombre promete más de lo que el nicho entrega en alcance.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">13 · Bear / oso</div>
+    <div class="fam">Bear: hombre corpulento y velludo · 2 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">256<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@bearbrazilspain</td><td class="r">$10,00</td><td class="r">12</td><td class="r">40</td><td class="r">3</td></tr><tr><td>replicable</td><td>@bobbymaruxxx</td><td class="r">$8,00</td><td class="r">12</td><td class="r">473</td><td class="r">1</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">Dos referentes de tres. Alcance bajo, 256, y precio ajustado. La evidencia no alcanza para recomendarlo ni para descartarlo.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">14 · Gótica</div>
+    <div class="fam">Gotica / alt · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">103<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@saracalixto</td><td class="r">$19,99</td><td class="r">12</td><td class="r">10.172</td><td class="r">2</td></tr><tr><td>replicable</td><td>@kadito</td><td class="r">$15,00</td><td class="r">12</td><td class="r">no medido</td><td class="r">0</td></tr><tr><td>emergente</td><td>@24ryder</td><td class="r">gratis</td><td class="r">12</td><td class="r">103</td><td class="r">4</td></tr></tbody></table>
+  <p class="nota">103 de mediana con 55% de reels. Estética fuerte, alcance bajo: es un nicho de comunidad, no de volumen.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">15 · Twink</div>
+    <div class="fam">Twink: hombre joven, delgado, pelo corto · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">45<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@aospinad</td><td class="r">$12,00</td><td class="r">12</td><td class="r">7.973</td><td class="r">4</td></tr><tr><td>replicable</td><td>@brenz_of</td><td class="r">$15,99</td><td class="r">7</td><td class="r">45</td><td class="r">0</td></tr><tr><td>emergente</td><td>@cinntwink20</td><td class="r">$7,99</td><td class="r">12</td><td class="r">no medido</td><td class="r">0</td></tr></tbody></table>
+  <p class="nota">La dispersión más alta del estudio: una cuenta en 7.973 y la mediana del nicho en 45. Se entra a competir contra un techo muy alto o a quedarse sin ver.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">16 · Ladyboy</div>
+    <div class="fam">Ladyboy, escena trans del sudeste asiatico como referencia de formato · 1 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">40<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@ts_angelique</td><td class="r">$39,99</td><td class="r">12</td><td class="r">40</td><td class="r">0</td></tr><tr><td>replicable</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">Un referente de tres: se agotaron los candidatos latinos con Instagram legible en dos fuentes. Mediana baja y el precio más alto del estudio, 39,99.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">17 · Fitness coach</div>
+    <div class="fam">Fitness vertiente coach de transformacion · 2 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">30<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@ironwoman01</td><td class="r">gratis</td><td class="r">12</td><td class="r">41</td><td class="r">3</td></tr><tr><td>replicable</td><td>@kingofnewage</td><td class="r">gratis</td><td class="r">12</td><td class="r">20</td><td class="r">4</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">Dos de tres, los dos gratis y con 80% de reels. Nicho de captación por volumen, no de suscripción.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">18 · Shemale</div>
+    <div class="fam">Shemale / vertiente trans con rasgos masculinos marcados · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">30<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@arianaangelsxo</td><td class="r">gratis</td><td class="r">12</td><td class="r">400</td><td class="r">2</td></tr><tr><td>replicable</td><td>@mariapia.ts</td><td class="r">gratis</td><td class="r">7</td><td class="r">30</td><td class="r">0</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">Los tres referentes gratis y una cuenta con más de treinta mil suscriptores. El modelo de página gratis en su forma más pura.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">19 · Femboy</div>
+    <div class="fam">Femboy: hombre joven de apariencia femenina · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">22<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@yourplaybunnyy</td><td class="r">$4,99</td><td class="r">11</td><td class="r">2.184</td><td class="r">0</td></tr><tr><td>replicable</td><td>@goddessnemeia</td><td class="r">gratis</td><td class="r">12</td><td class="r">22</td><td class="r">0</td></tr><tr><td>emergente</td><td>@joelbazzetti</td><td class="r">$10,00</td><td class="r">12</td><td class="r">no medido</td><td class="r">0</td></tr></tbody></table>
+  <p class="nota">Cero outliers en 35 piezas. No es solo un nicho pequeño: es un nicho sin techo, sin ninguna pieza que se salga del patrón.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">20 · Trend cocina</div>
+    <div class="fam">Cocinar en el contenido adulto · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">6<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@miiki.xx</td><td class="r">gratis</td><td class="r">12</td><td class="r">6</td><td class="r">2</td></tr><tr><td>replicable</td><td>@salomer05</td><td class="r">$9,99</td><td class="r">12</td><td class="r">513</td><td class="r">1</td></tr><tr><td>emergente</td><td>@kundalini_neni</td><td class="r">$12,21</td><td class="r">12</td><td class="r">5</td><td class="r">5</td></tr></tbody></table>
+  <p class="nota">El mínimo de mediana del estudio y, a la vez, la mayor proporción de outliers. Un nicho donde una pieza bien hecha multiplica por quince.</p>
+</div><div class="nicard">
+  <div class="cab"><div><div class="nn">21 · Petite</div>
+    <div class="fam">Petite · 3 de 3 referentes</div></div>
+    <div style="text-align:right"><div class="cifra">0<small>likes medianos por pieza</small></div></div>
+  </div>
+  <table><thead><tr><th>Cupo</th><th>Cuenta</th><th class="r">Precio</th><th class="r">Piezas</th>
+  <th class="r">Likes mediana</th><th class="r">Desprop.</th></tr></thead><tbody><tr><td>techo</td><td>@cherrykath18</td><td class="r">gratis</td><td class="r">12</td><td class="r">no medido</td><td class="r">0</td></tr><tr><td>replicable</td><td>@sanchanclau</td><td class="r">$12,00</td><td class="r">12</td><td class="r">2.170</td><td class="r">3</td></tr><tr><td>emergente</td><td colspan="5" style="color:#5C6F66">Sin referente que cumpla el cupo</td></tr></tbody></table>
+  <p class="nota">Cero de mediana con la cuenta más grande del estudio por suscriptores. La prueba de que Instagram no es el termómetro de este mercado.</p>
+</div></div></div></section><section class="bloque onepager pb"><h2 class="sec"><span class="num">10 · </span>El estudio en una página</h2><p class="entrada">Para circular sin el resto del informe.</p>
+  <div class="cifras">
+    <div class="cf"><b>11.413</b><span>mediana del nicho más fuerte, morena</span></div>
+    <div class="cf"><b>1.902×</b><span>diferencia entre el primero y el último nicho</span></div>
+    <div class="cf"><b>0,55</b><span>correlación entre precio y alcance</span></div>
+    <div class="cf"><b>-0,17</b><span>correlación entre reels y alcance</span></div>
+    <div class="cf"><b>17</b><span>de 59 cobran cero y operan</span></div>
+    <div class="cf"><b>123.740</b><span>suscriptores en una cuenta sin Instagram activo</span></div>
+  </div>
+  <div class="mod n1"><p class="et">Qué recomiendo</p><p>Entrar por <b>morena</b>, <b>gordita</b> y <b>trans femenina</b>, donde el alcance está probado y la operación es amateur. Sostener dos cuentas de volumen con <b>página gratis</b> en shemale y fitness coach. Usar <b>tetonas</b> como banco de pruebas de formato. Y construir el canal (Instagram para descubrimiento, directorio para conversión, página gratis como puerta) antes de prometer facturación.</p></div>
+  <p class="nota">VITRINA · 1.934 perfiles censados, 59 creadores medidos, 671 piezas. Corte 9 de diciembre de 2026. Preparado para Shelby Agency.</p>
+
+
+</section><section class="bloque anexo pb"><div class="franja"><div class="cuerpo"><div class="opener"><h2 class="sec"><span class="num">A · </span>Anexo: los 59 referentes</h2><p class="entrada">Una fila por creador, en el orden de la tabla de nichos. «No medido» solo aparece donde el Instagram era privado o inexistente, y en esos casos la cuenta se sustituyó hasta completar el cupo.</p></div></div></div><div class="franja-full"><table class="fichas">
+    <thead><tr><th>Nicho</th><th>Creador</th><th>Instagram</th><th>Cupo</th><th class="r">Likes OF</th><th class="r">Precio</th><th class="r">Mediana IG</th><th class="r">Out.</th></tr></thead>
+    <tbody>
+    <tr>
+<td class="dim">Morena</td>
+<td class="nm">@gigardez</td>
+<td class="dim">@gabygardez</td>
+<td class="dim">techo</td>
+<td class="r">351.511</td>
+<td class="r">$15,50</td>
+<td class="r">15.735</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Morena</td>
+<td class="nm">@yurgenis_of</td>
+<td class="dim">@yurgenis</td>
+<td class="dim">replicable</td>
+<td class="r">163.454</td>
+<td class="r">$35,00</td>
+<td class="r">188</td>
+<td class="r">6</td>
+</tr>
+<tr>
+<td class="dim">Morena</td>
+<td class="nm">@miashleyloo</td>
+<td class="dim">@MiAshleyLoo</td>
+<td class="dim">replicable</td>
+<td class="r">148.071</td>
+<td class="r">$13,99</td>
+<td class="r">11.413</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Gordita / curvy</td>
+<td class="nm">@dahyn11</td>
+<td class="dim">@dahyn1xoficial</td>
+<td class="dim">techo</td>
+<td class="r">520.006</td>
+<td class="r">$20,00</td>
+<td class="r">5.305</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Gordita / curvy</td>
+<td class="nm">@dianaestrada</td>
+<td class="dim">@dianaestradaofficial_9</td>
+<td class="dim">replicable</td>
+<td class="r">253.029</td>
+<td class="r">$25,00</td>
+<td class="r">33.253</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Gordita / curvy</td>
+<td class="nm">@krenz</td>
+<td class="dim">@Krenz.okk</td>
+<td class="dim">replicable</td>
+<td class="r">11.103</td>
+<td class="r">$12,00</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Trans femenina</td>
+<td class="nm">@theycallmemami</td>
+<td class="dim">@caamibernaal</td>
+<td class="dim">techo</td>
+<td class="r">218.483</td>
+<td class="r">$20,00</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Trans femenina</td>
+<td class="nm">@isofigirl</td>
+<td class="dim">@isofigirl</td>
+<td class="dim">replicable</td>
+<td class="r">130.410</td>
+<td class="r">$10,00</td>
+<td class="r">23.763</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Trans femenina</td>
+<td class="nm">@luisaf.garcia</td>
+<td class="dim">@Luisaf.garcia2</td>
+<td class="dim">emergente</td>
+<td class="r">85.383</td>
+<td class="r">$50,00</td>
+<td class="r">3.998</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Fitness gimnasio</td>
+<td class="nm">@danielafainus</td>
+<td class="dim">@Danielafainus</td>
+<td class="dim">techo</td>
+<td class="r">256.586</td>
+<td class="r">$14,99</td>
+<td class="r">46.754</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Fitness gimnasio</td>
+<td class="nm">@facuvortex</td>
+<td class="dim">@Facuvortex</td>
+<td class="dim">replicable</td>
+<td class="r">118.480</td>
+<td class="r">$10,50</td>
+<td class="r">3.902</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Fitness gimnasio</td>
+<td class="nm">@jadeee_x</td>
+<td class="dim">@Itsale.j</td>
+<td class="dim">emergente</td>
+<td class="r">64.356</td>
+<td class="r">gratis</td>
+<td class="r">1.205</td>
+<td class="r">4</td>
+</tr>
+<tr>
+<td class="dim">Tetonas</td>
+<td class="nm">@karelyruizoficial</td>
+<td class="dim">@Karelyruiz</td>
+<td class="dim">techo</td>
+<td class="r">1.463.268</td>
+<td class="r">$16,00</td>
+<td class="r">18.092</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Tetonas</td>
+<td class="nm">@karolteengdl</td>
+<td class="dim">@Karolsmith_oficial</td>
+<td class="dim">replicable</td>
+<td class="r">607.910</td>
+<td class="r">$6,00</td>
+<td class="r">371</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Tetonas</td>
+<td class="nm">@jocessita</td>
+<td class="dim">@jocessita_oficial</td>
+<td class="dim">replicable</td>
+<td class="r">177.142</td>
+<td class="r">$4,99</td>
+<td class="r">2.581</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Fitness atleta</td>
+<td class="nm">@ashleycarolina</td>
+<td class="dim">@Carol.Ashle122</td>
+<td class="dim">techo</td>
+<td class="r">762.229</td>
+<td class="r">$15,00</td>
+<td class="r">10.662</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Fitness atleta</td>
+<td class="nm">@mysweetapple</td>
+<td class="dim">@mysweetappleofficial</td>
+<td class="dim">replicable</td>
+<td class="r">270.802</td>
+<td class="r">$12,00</td>
+<td class="r">1.974</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Fitness atleta</td>
+<td class="nm">@soyluiicam</td>
+<td class="dim">@Soyluiicamtv</td>
+<td class="dim">replicable</td>
+<td class="r">104.623</td>
+<td class="r">$10,00</td>
+<td class="r">261</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Musculoso</td>
+<td class="nm">@matiasochoa02</td>
+<td class="dim">@matiasochoa02</td>
+<td class="dim">techo</td>
+<td class="r">130.504</td>
+<td class="r">$19,99</td>
+<td class="r">21.350</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Musculoso</td>
+<td class="nm">@jahp1998</td>
+<td class="dim">@Alexander291198</td>
+<td class="dim">replicable</td>
+<td class="r">122.508</td>
+<td class="r">$12,00</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Musculoso</td>
+<td class="nm">@romariolopezcx</td>
+<td class="dim">@romalopezxc</td>
+<td class="dim">emergente</td>
+<td class="r">96.220</td>
+<td class="r">$12,00</td>
+<td class="r">1.749</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Culonas</td>
+<td class="nm">@terezzalove</td>
+<td class="dim">@lorenag_model</td>
+<td class="dim">techo</td>
+<td class="r">1.021.587</td>
+<td class="r">gratis</td>
+<td class="r">1.622</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Culonas</td>
+<td class="nm">@joselisjohana</td>
+<td class="dim">@lachiqui.chaparrita</td>
+<td class="dim">replicable</td>
+<td class="r">439.138</td>
+<td class="r">$10,00</td>
+<td class="r">1.939</td>
+<td class="r">4</td>
+</tr>
+<tr>
+<td class="dim">Culonas</td>
+<td class="nm">@soydalmartinez</td>
+<td class="dim">@Soydalmartinez</td>
+<td class="dim">emergente</td>
+<td class="r">373.747</td>
+<td class="r">$15,00</td>
+<td class="r">1.685</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Trend lienzo</td>
+<td class="nm">@xmiranda99</td>
+<td class="dim">@Mirandagremory</td>
+<td class="dim">techo</td>
+<td class="r">536.062</td>
+<td class="r">gratis</td>
+<td class="r">1.207</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Trend lienzo</td>
+<td class="nm">@indieonline</td>
+<td class="dim">@Indiepuesta</td>
+<td class="dim">replicable</td>
+<td class="r">34.212</td>
+<td class="r">gratis</td>
+<td class="r">2.236</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Trend lienzo</td>
+<td class="nm">@danidarkan</td>
+<td class="dim">@danidarkan</td>
+<td class="dim">emergente</td>
+<td class="r">4.546</td>
+<td class="r">$10,00</td>
+<td class="r">52</td>
+<td class="r">4</td>
+</tr>
+<tr>
+<td class="dim">Anime / cosplay</td>
+<td class="nm">@marcelaamq</td>
+<td class="dim">@marcelaamq</td>
+<td class="dim">techo</td>
+<td class="r">354.953</td>
+<td class="r">$15,00</td>
+<td class="r">2.847</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Anime / cosplay</td>
+<td class="nm">@manekiso03</td>
+<td class="dim">@ManekiSo</td>
+<td class="dim">replicable</td>
+<td class="r">295.913</td>
+<td class="r">$9,99</td>
+<td class="r">1.111</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Anime / cosplay</td>
+<td class="nm">@cissnei</td>
+<td class="dim">@cissnei.xo</td>
+<td class="dim">replicable</td>
+<td class="r">8.668</td>
+<td class="r">gratis</td>
+<td class="r">3</td>
+<td class="r">4</td>
+</tr>
+<tr>
+<td class="dim">Girl next door</td>
+<td class="nm">@isabellatorres03</td>
+<td class="dim">@Bella.a.tt</td>
+<td class="dim">techo</td>
+<td class="r">700.381</td>
+<td class="r">gratis</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Girl next door</td>
+<td class="nm">@sofiafajardo01</td>
+<td class="dim">@1sofiafajardo</td>
+<td class="dim">replicable</td>
+<td class="r">77.647</td>
+<td class="r">$12,50</td>
+<td class="r">1.052</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Girl next door</td>
+<td class="nm">@florrprovenzano</td>
+<td class="dim">@florrprovenzano</td>
+<td class="dim">emergente</td>
+<td class="r">37.908</td>
+<td class="r">$20,00</td>
+<td class="r">2.272</td>
+<td class="r">5</td>
+</tr>
+<tr>
+<td class="dim">Luxury</td>
+<td class="nm">@i_am_freya</td>
+<td class="dim">@i_am_freyavip</td>
+<td class="dim">techo</td>
+<td class="r">369.829</td>
+<td class="r">gratis</td>
+<td class="r">5</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Luxury</td>
+<td class="nm">@death_cannibal</td>
+<td class="dim">@deathgothicc</td>
+<td class="dim">replicable</td>
+<td class="r">178.031</td>
+<td class="r">$20,00</td>
+<td class="r">9.913</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Luxury</td>
+<td class="nm">@charlie_free</td>
+<td class="dim">@ccharrlie_</td>
+<td class="dim">emergente</td>
+<td class="r">99.660</td>
+<td class="r">gratis</td>
+<td class="r">310</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Bear / oso</td>
+<td class="nm">@bearbrazilspain</td>
+<td class="dim">@netodarbra</td>
+<td class="dim">techo</td>
+<td class="r">20.691</td>
+<td class="r">$10,00</td>
+<td class="r">40</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Bear / oso</td>
+<td class="nm">@bobbymaruxxx</td>
+<td class="dim">@bobbymaru1</td>
+<td class="dim">replicable</td>
+<td class="r">2.729</td>
+<td class="r">$8,00</td>
+<td class="r">473</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Gótica</td>
+<td class="nm">@saracalixto</td>
+<td class="dim">@saracalixtocr</td>
+<td class="dim">techo</td>
+<td class="r">302.264</td>
+<td class="r">$19,99</td>
+<td class="r">10.172</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Gótica</td>
+<td class="nm">@kadito</td>
+<td class="dim">@kadito_sg</td>
+<td class="dim">replicable</td>
+<td class="r">7.457</td>
+<td class="r">$15,00</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Gótica</td>
+<td class="nm">@24ryder</td>
+<td class="dim">@carolinaryder__</td>
+<td class="dim">emergente</td>
+<td class="r">113.222</td>
+<td class="r">gratis</td>
+<td class="r">103</td>
+<td class="r">4</td>
+</tr>
+<tr>
+<td class="dim">Twink</td>
+<td class="nm">@aospinad</td>
+<td class="dim">@alejoospina</td>
+<td class="dim">techo</td>
+<td class="r">547.293</td>
+<td class="r">$12,00</td>
+<td class="r">7.973</td>
+<td class="r">4</td>
+</tr>
+<tr>
+<td class="dim">Twink</td>
+<td class="nm">@brenz_of</td>
+<td class="dim">@brennz_of</td>
+<td class="dim">replicable</td>
+<td class="r">69.087</td>
+<td class="r">$15,99</td>
+<td class="r">45</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Twink</td>
+<td class="nm">@cinntwink20</td>
+<td class="dim">@_.sadgasm0</td>
+<td class="dim">emergente</td>
+<td class="r">31.012</td>
+<td class="r">$7,99</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Ladyboy</td>
+<td class="nm">@ts_angelique</td>
+<td class="dim">@angelique.andrea.ts</td>
+<td class="dim">techo</td>
+<td class="r">8.920</td>
+<td class="r">$39,99</td>
+<td class="r">40</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Fitness coach</td>
+<td class="nm">@ironwoman01</td>
+<td class="dim">@claudiagonzalez.fit</td>
+<td class="dim">techo</td>
+<td class="r">97.234</td>
+<td class="r">gratis</td>
+<td class="r">41</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Fitness coach</td>
+<td class="nm">@kingofnewage</td>
+<td class="dim">@kingofnewage_kl</td>
+<td class="dim">replicable</td>
+<td class="r">26.191</td>
+<td class="r">gratis</td>
+<td class="r">20</td>
+<td class="r">4</td>
+</tr>
+<tr>
+<td class="dim">Shemale</td>
+<td class="nm">@arianaangelsxo</td>
+<td class="dim">@heavenscharmangel</td>
+<td class="dim">techo</td>
+<td class="r">745.029</td>
+<td class="r">gratis</td>
+<td class="r">400</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Shemale</td>
+<td class="nm">@mariapia.ts</td>
+<td class="dim">@mariapia.ts</td>
+<td class="dim">replicable</td>
+<td class="r">151.693</td>
+<td class="r">gratis</td>
+<td class="r">30</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Shemale</td>
+<td class="nm">@andreita1909</td>
+<td class="dim">@andru.o.f</td>
+<td class="dim">replicable</td>
+<td class="r">22.364</td>
+<td class="r">gratis</td>
+<td class="r">4</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Femboy</td>
+<td class="nm">@yourplaybunnyy</td>
+<td class="dim">@urplaybunnyy</td>
+<td class="dim">techo</td>
+<td class="r">93.918</td>
+<td class="r">$4,99</td>
+<td class="r">2.184</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Femboy</td>
+<td class="nm">@goddessnemeia</td>
+<td class="dim">@goddessnemeia</td>
+<td class="dim">replicable</td>
+<td class="r">14.119</td>
+<td class="r">gratis</td>
+<td class="r">22</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Femboy</td>
+<td class="nm">@joelbazzetti</td>
+<td class="dim">@joelbazzetti</td>
+<td class="dim">emergente</td>
+<td class="r">5.698</td>
+<td class="r">$10,00</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Trend cocina</td>
+<td class="nm">@miiki.xx</td>
+<td class="dim">@mikifitnesstv</td>
+<td class="dim">techo</td>
+<td class="r">474.723</td>
+<td class="r">gratis</td>
+<td class="r">6</td>
+<td class="r">2</td>
+</tr>
+<tr>
+<td class="dim">Trend cocina</td>
+<td class="nm">@salomer05</td>
+<td class="dim">@Salorv.051</td>
+<td class="dim">replicable</td>
+<td class="r">16.543</td>
+<td class="r">$9,99</td>
+<td class="r">513</td>
+<td class="r">1</td>
+</tr>
+<tr>
+<td class="dim">Trend cocina</td>
+<td class="nm">@kundalini_neni</td>
+<td class="dim">@prana_babe</td>
+<td class="dim">emergente</td>
+<td class="r">4.049</td>
+<td class="r">$12,21</td>
+<td class="r">5</td>
+<td class="r">5</td>
+</tr>
+<tr>
+<td class="dim">Petite</td>
+<td class="nm">@cherrykath18</td>
+<td class="dim">@cherry.lutv</td>
+<td class="dim">techo</td>
+<td class="r">1.074.631</td>
+<td class="r">gratis</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+<tr>
+<td class="dim">Petite</td>
+<td class="nm">@sanchanclau</td>
+<td class="dim">@sanchanclaudia</td>
+<td class="dim">replicable</td>
+<td class="r">319.861</td>
+<td class="r">$12,00</td>
+<td class="r">2.170</td>
+<td class="r">3</td>
+</tr>
+<tr>
+<td class="dim">Petite</td>
+<td class="nm">@onlyrociove</td>
+<td class="dim">@rocioveok</td>
+<td class="dim">replicable</td>
+<td class="r">88.657</td>
+<td class="r">$9,98</td>
+<td class="r">0</td>
+<td class="r">0</td>
+</tr>
+    </tbody>
+  </table></div><div class="franja"><div class="cuerpo"></div><aside class="lado"><p class="nota">Corte 9 de diciembre de 2026. Likes de OnlyFans según la ficha pública; mediana de Instagram sobre las once o doce piezas más recientes. Precio en dólares; «gratis» cuando la suscripción es cero.</p></aside></div></section><section class="bloque anexo"><div class="franja"><div class="cuerpo"><div class="opener"><h2 class="sec"><span class="num">B · </span>Anexo: las piezas desproporcionadas</h2><p class="entrada">Las veinticuatro cuentas donde la mejor pieza se aleja más de su propia mediana. Es el ranking de lo irrepetible: sirve para leer qué tipo de contenido rompe el patrón de una cuenta, no para prometer que se puede repetir.</p></div></div></div><div class="franja-full"><table class="fichas">
+    <thead><tr><th>Nicho</th><th>Creador</th><th class="r">Mediana</th><th class="r">Mejor pieza</th><th class="r">Veces</th></tr></thead>
+    <tbody><tr><td class="dim">Trend lienzo</td><td class="nm">@danidarkan</td><td class="r">52</td><td class="r">17.150</td><td class="r">330×</td></tr>
+<tr><td class="dim">Morena</td><td class="nm">@yurgenis_of</td><td class="r">188</td><td class="r">19.163</td><td class="r">102×</td></tr>
+<tr><td class="dim">Fitness coach</td><td class="nm">@kingofnewage</td><td class="r">20</td><td class="r">935</td><td class="r">47×</td></tr>
+<tr><td class="dim">Fitness coach</td><td class="nm">@ironwoman01</td><td class="r">41</td><td class="r">1.346</td><td class="r">33×</td></tr>
+<tr><td class="dim">Anime / cosplay</td><td class="nm">@cissnei</td><td class="r">3</td><td class="r">63</td><td class="r">21×</td></tr>
+<tr><td class="dim">Trend cocina</td><td class="nm">@kundalini_neni</td><td class="r">5</td><td class="r">75</td><td class="r">15×</td></tr>
+<tr><td class="dim">Fitness gimnasio</td><td class="nm">@jadeee_x</td><td class="r">1.205</td><td class="r">17.700</td><td class="r">15×</td></tr>
+<tr><td class="dim">Tetonas</td><td class="nm">@karolteengdl</td><td class="r">371</td><td class="r">4.602</td><td class="r">12×</td></tr>
+<tr><td class="dim">Bear / oso</td><td class="nm">@bobbymaruxxx</td><td class="r">473</td><td class="r">5.294</td><td class="r">11×</td></tr>
+<tr><td class="dim">Gordita / curvy</td><td class="nm">@dianaestrada</td><td class="r">33.253</td><td class="r">303.827</td><td class="r">9×</td></tr>
+<tr><td class="dim">Gótica</td><td class="nm">@24ryder</td><td class="r">103</td><td class="r">887</td><td class="r">9×</td></tr>
+<tr><td class="dim">Girl next door</td><td class="nm">@sofiafajardo01</td><td class="r">1.052</td><td class="r">8.720</td><td class="r">8×</td></tr>
+<tr><td class="dim">Trend lienzo</td><td class="nm">@xmiranda99</td><td class="r">1.207</td><td class="r">7.892</td><td class="r">7×</td></tr>
+<tr><td class="dim">Tetonas</td><td class="nm">@jocessita</td><td class="r">2.581</td><td class="r">16.369</td><td class="r">6×</td></tr>
+<tr><td class="dim">Culonas</td><td class="nm">@joselisjohana</td><td class="r">1.939</td><td class="r">11.623</td><td class="r">6×</td></tr>
+<tr><td class="dim">Twink</td><td class="nm">@aospinad</td><td class="r">7.973</td><td class="r">47.322</td><td class="r">6×</td></tr>
+<tr><td class="dim">Bear / oso</td><td class="nm">@bearbrazilspain</td><td class="r">40</td><td class="r">235</td><td class="r">6×</td></tr>
+<tr><td class="dim">Anime / cosplay</td><td class="nm">@marcelaamq</td><td class="r">2.847</td><td class="r">16.359</td><td class="r">6×</td></tr>
+<tr><td class="dim">Petite</td><td class="nm">@sanchanclau</td><td class="r">2.170</td><td class="r">11.741</td><td class="r">5×</td></tr>
+<tr><td class="dim">Tetonas</td><td class="nm">@karelyruizoficial</td><td class="r">18.092</td><td class="r">94.176</td><td class="r">5×</td></tr>
+<tr><td class="dim">Musculoso</td><td class="nm">@romariolopezcx</td><td class="r">1.749</td><td class="r">8.940</td><td class="r">5×</td></tr>
+<tr><td class="dim">Shemale</td><td class="nm">@arianaangelsxo</td><td class="r">400</td><td class="r">1.892</td><td class="r">5×</td></tr>
+<tr><td class="dim">Gótica</td><td class="nm">@saracalixto</td><td class="r">10.172</td><td class="r">47.215</td><td class="r">5×</td></tr>
+<tr><td class="dim">Luxury</td><td class="nm">@death_cannibal</td><td class="r">9.913</td><td class="r">44.897</td><td class="r">5×</td></tr></tbody>
+  </table></div><div class="franja"><div class="cuerpo"><h3>Los diez más grandes por likes en OnlyFans</h3></div><aside class="lado"><p class="nota">«Veces» es la mejor pieza dividida por la mediana de la misma cuenta. Solo cuentas con mediana mayor que cero.</p></aside></div><div class="franja-full"><table class="keep fichas">
+    <thead><tr><th>Nicho</th><th>Creador</th><th class="r">Likes OF</th><th class="r">Precio</th><th class="r">Mediana IG</th></tr></thead>
+    <tbody><tr><td class="dim">Tetonas</td><td class="nm">@karelyruizoficial</td><td class="r">1.463.268</td><td class="r">$16</td><td class="r">18.092</td></tr><tr><td class="dim">Petite</td><td class="nm">@cherrykath18</td><td class="r">1.074.631</td><td class="r">gratis</td><td class="r">0</td></tr><tr><td class="dim">Culonas</td><td class="nm">@terezzalove</td><td class="r">1.021.587</td><td class="r">gratis</td><td class="r">1.622</td></tr><tr><td class="dim">Fitness atleta</td><td class="nm">@ashleycarolina</td><td class="r">762.229</td><td class="r">$15</td><td class="r">10.662</td></tr><tr><td class="dim">Girl next door</td><td class="nm">@isabellatorres03</td><td class="r">700.381</td><td class="r">gratis</td><td class="r">0</td></tr><tr><td class="dim">Trend lienzo</td><td class="nm">@xmiranda99</td><td class="r">536.062</td><td class="r">gratis</td><td class="r">1.207</td></tr><tr><td class="dim">Gordita / curvy</td><td class="nm">@dahyn11</td><td class="r">520.006</td><td class="r">$20</td><td class="r">5.305</td></tr></tbody>
+  </table></div><div class="franja"><div class="cuerpo"><h3>Las cuentas que muestran suscriptores</h3></div><aside class="lado"><p class="nota">Los likes de OnlyFans premian también la antigüedad de la cuenta, no solo el rendimiento actual. Por eso no se usan como medida principal en este informe.</p></aside></div><div class="franja-full"><table class="keep fichas">
+    <thead><tr><th>Creador</th><th>Nicho</th><th class="r">Suscriptores</th><th class="r">Precio</th><th class="r">Mediana IG</th></tr></thead>
+    <tbody><tr><td class="nm">@mariapia.ts</td><td class="dim">Shemale</td><td class="r">30.615</td><td class="r">gratis</td><td class="r">30</td></tr><tr><td class="nm">@indieonline</td><td class="dim">Trend lienzo</td><td class="r">8.877</td><td class="r">gratis</td><td class="r">2.236</td></tr><tr><td class="nm">@charlie_free</td><td class="dim">Luxury</td><td class="r">5.264</td><td class="r">gratis</td><td class="r">310</td></tr><tr><td class="nm">@24ryder</td><td class="dim">Gótica</td><td class="r">3.733</td><td class="r">gratis</td><td class="r">103</td></tr><tr><td class="nm">@ironwoman01</td><td class="dim">Fitness coach</td><td class="r">3.285</td><td class="r">gratis</td><td class="r">41</td></tr><tr><td class="nm">@andreita1909</td><td class="dim">Shemale</td><td class="r">3.033</td><td class="r">gratis</td><td class="r">4</td></tr></tbody>
+  </table></div><div class="franja"><div class="cuerpo"></div><aside class="lado"><p class="nota">Solo siete de los 59 publican el contador, todos con suscripción gratuita. En las cuentas de pago ese dato no es público.</p></aside></div></section>
+</body></html>
