@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cashea: benchmark del BNPL y tres propuestas · 30/12/2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html { background:#E6E6E4; }
+.sheet { max-width:210mm; margin:0 auto; background:#FFFFFF; padding:14mm 14mm 18mm; box-shadow:0 0 24px rgba(0,0,0,.08); }
+.page { margin-top:14mm; padding-top:8mm; border-top:1px solid #E6E6E4; }
+.cover .logo { margin:0 0 14mm 0; }
+@media (max-width:700px) { .sheet { padding:8mm 6mm 10mm; } body { font-size:10.5pt; } td { font-size:8.5pt; } th { font-size:8pt; } .wheelwrap { grid-template-columns:1fr; } .pc { grid-template-columns:1fr; } .cover h1 { font-size:22pt; } .cover .yellow { padding:6mm; } }
+* { box-sizing: border-box; }
+body { margin:0; font-family:'Instrument Sans', Poppins, 'Helvetica Neue', Arial, sans-serif; font-size:11pt; line-height:1.46; color:#1A1917; }
+h1,h2,h3,h4 { font-family: Poppins, 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; margin:0; line-height:1.15; }
+h2 { font-size:17pt; font-weight:700; margin:0 0 6px 0; padding-bottom:6px; border-bottom:5px solid #FDFA3D; }
+h3 { font-size:12pt; font-weight:600; margin:14px 0 6px; }
+p { margin:0 0 7px; }
+.page { page-break-before: always; }
+.cover { page-break-after: always; }
+.kicker { font-family:Poppins, sans-serif; font-weight:600; font-size:9pt; letter-spacing:0.08em; text-transform:uppercase; color:#5B22CE; margin-bottom:6px; }
+.lead { font-size:11.5pt; line-height:1.4; }
+table { width:100%; border-collapse:collapse; margin:6px 0 10px; }
+th { background:#FDFA3D; font-family:Poppins, sans-serif; font-weight:600; font-size:9pt; text-align:left; padding:5px 6px; border-bottom:2px solid #1A1917; }
+td { font-size:9.5pt; padding:5px 6px; border-bottom:1px solid #E6E6E4; vertical-align:top; }
+td.n { white-space:nowrap; }
+sup.src { font-size:7pt; font-weight:600; color:#5B22CE; margin-left:1px; }
+.chip { display:inline-block; color:#fff; font-family:Poppins, sans-serif; font-weight:600; font-size:7.5pt; padding:2px 7px; border-radius:10px; white-space:nowrap; }
+.doc { background:#1F9D55; } .par { background:#E0A100; } .fal { background:#D64545; }
+.box { padding:9px 12px; margin:8px 0; background:#F6F6F4; border-left:5px solid #1A1917; page-break-inside:avoid; }
+.box.imp { background:#FDFA3D; }
+.box .t { font-family:Poppins, sans-serif; font-weight:700; font-size:9pt; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:3px; }
+.pc { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:8px 0; }
+.pc > div { padding:7px 10px; page-break-inside:avoid; font-size:9.5pt; }
+.pro { background:#F2FAF4; border-left:5px solid #1F9D55; } .con { background:#FDF3F3; border-left:5px solid #D64545; }
+.pc .t { font-family:Poppins, sans-serif; font-weight:700; font-size:9pt; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:4px; }
+ul { margin:3px 0 6px 16px; padding:0; } li { margin:0 0 3px; }
+.wheelwrap { display:grid; grid-template-columns:120mm 1fr; gap:8px; align-items:center; margin:6px 0 10px; }
+.legend { font-size:10pt; } .legend div { margin-bottom:8px; }
+ol.q { margin:4px 0 8px 18px; padding:0; } ol.q li { margin-bottom:5px; }
+.srcs { font-size:8pt; line-height:1.35; margin:4px 0 0 16px; padding:0; } .srcs li { margin-bottom:3px; }
+.cover .logo { width:44mm; margin:20mm 0 30mm 0; }
+.cover h1 { font-size:30pt; font-weight:800; margin:0 0 8mm 0; max-width:175mm; }
+.coverband { background:#1A1917; color:#FFFFFF; padding:7mm 9mm; margin-top:12mm; page-break-inside:avoid; }
+.coverband p { margin:0 0 3mm; font-size:11pt; }
+.coverband .small { color:#E6E6E4; font-size:9pt; margin:0; }
+.cover .sub { font-size:13pt; max-width:165mm; margin-bottom:11mm; line-height:1.4; }
+.cover .yellow { background:#FDFA3D; padding:9mm 9mm; margin-bottom:9mm; }
+.cover .yellow h3 { margin:0 0 5mm; font-size:12pt; }
+.cover .yellow p { margin:0 0 4mm; font-size:11pt; }
+.small { font-size:8.5pt; color:#353430; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<section class="cover">
+<img class="logo" src="data:image/png;base64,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" alt="cashea">
+<div class="kicker">Documento de trabajo · 30 de diciembre de 2026</div>
+<h1>Cashea: de dónde viene el negocio de comprar ahora y pagar después, y tres propuestas para lo que sigue</h1>
+<p class="sub">Benchmark global y de Venezuela, lectura del modelo de Cashea desde fuera, y tres propuestas con sus pros, sus contras y el impacto que pueden tener.</p>
+<div class="yellow">
+<h3>Las tres propuestas</h3>
+<p><strong>1. Fondear con dinero de terceros.</strong> La ruta que ya siguen los líderes del sector. En Cashea, el 98,5 % de los adelantos sale de recursos propios.</p>
+<p><strong>2. Comercios por integración, con Yummy.</strong> Que un comercio entre a Cashea cuando entra a Yummy, sin visita comercial.</p>
+<p><strong>3. Una membresía paga.</strong> Un ingreso que no depende del comercio, dentro del Club Cashea Más.</p>
+</div>
+<div class="coverband">
+<p>Preparado por Alejandro Martínez para la reunión con Cashea.</p>
+<p class="small">Las cifras de Cashea son declaraciones de la empresa en su web o en prensa; no hay estados financieros auditados públicos. Las cifras calculadas aquí se marcan como ilustrativas. Lo que no está en ninguna fuente queda marcado como falta información.</p>
+</div>
+</section>
+
+<section class="page">
+<div class="kicker">Resumen de la investigación</div>
+<h2>La rueda del GTM de Cashea, área por área</h2>
+<p class="lead">Diez áreas del go-to-market de Cashea, leídas desde fuentes públicas al 30 de diciembre de 2026. Lo que no está en ninguna fuente queda marcado como falta información.</p>
+<div class="wheelwrap">
+<svg viewBox="0 0 400 400" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M204.5 27.9 A172 172 0 0 1 299.9 60.0 L258.1 118.6 A100 100 0 0 0 202.6 100.0 Z" fill="#1F9D55"/>
+<path d="M304.7 63.5 A172 172 0 0 1 363.1 145.4 L294.8 168.3 A100 100 0 0 0 260.9 120.7 Z" fill="#E0A100"/>
+<path d="M364.9 151.2 A172 172 0 0 1 364.0 251.7 L295.4 230.1 A100 100 0 0 0 295.9 171.6 Z" fill="#E0A100"/>
+<path d="M362.1 257.4 A172 172 0 0 1 302.3 338.3 L259.5 280.4 A100 100 0 0 0 294.3 233.4 Z" fill="#E0A100"/>
+<path d="M297.4 341.7 A172 172 0 0 1 201.5 372.0 L200.9 300.0 A100 100 0 0 0 256.6 282.4 Z" fill="#E0A100"/>
+<path d="M195.5 371.9 A172 172 0 0 1 100.1 340.0 L141.9 281.4 A100 100 0 0 0 197.4 300.0 Z" fill="#D64545"/>
+<path d="M95.3 336.5 A172 172 0 0 1 36.9 254.6 L105.2 231.7 A100 100 0 0 0 139.1 279.3 Z" fill="#E0A100"/>
+<path d="M35.1 248.8 A172 172 0 0 1 36.0 148.3 L104.6 169.9 A100 100 0 0 0 104.1 228.4 Z" fill="#E0A100"/>
+<path d="M37.9 142.6 A172 172 0 0 1 97.7 61.7 L140.5 119.6 A100 100 0 0 0 105.7 166.6 Z" fill="#E0A100"/>
+<path d="M102.6 58.3 A172 172 0 0 1 198.5 28.0 L199.1 100.0 A100 100 0 0 0 143.4 117.6 Z" fill="#1F9D55"/>
+<circle cx="200" cy="200" r="80" fill="#FDFA3D"/>
+<text x="200" y="192" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="30" fill="#1A1917">GTM</text>
+<text x="200" y="214" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="600" font-size="14" fill="#1A1917">Cashea</text>
+<text x="200" y="231" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="400" font-size="9" fill="#353430">10 áreas · 30 dic 2026</text>
+<g font-family="Poppins, sans-serif" font-weight="700" font-size="20" fill="#FFFFFF" text-anchor="middle">
+<text x="242" y="76">1</text><text x="310" y="125">2</text><text x="336" y="205">3</text><text x="310" y="285">4</text><text x="242" y="334">5</text><text x="158" y="334">6</text><text x="90" y="285">7</text><text x="64" y="205">8</text><text x="90" y="125">9</text><text x="158" y="76">10</text>
+</g>
+</svg>
+<div class="legend">
+<div><span class="chip doc">Documentado</span><br>Con fuente fechada que responde la pregunta central del área.</div>
+<div><span class="chip par">En parte</span><br>Sabemos cómo funciona; falta la cifra que lo dimensiona.</div>
+<div><span class="chip fal">Falta información</span><br>No hay ninguna fuente pública para el área.</div>
+</div>
+</div>
+<table>
+<tr><th style="width:6%">#</th><th style="width:20%">Área</th><th style="width:13%">Estado</th><th>Lo que encontramos</th><th style="width:27%">Falta información</th></tr>
+<tr><td class="n">1</td><td>Mercado y tendencia</td><td><span class="chip doc">Documentado</span></td><td>El BNPL mundial movió unos US$ 300 mil millones en 2025 y se prevén US$ 500 mil millones para 2030. En Venezuela, los pagos financiados crecieron 170 % en 2026 y sumaron más de 17 millones de financiamientos.<sup class="src">1</sup><sup class="src">39</sup></td><td>Qué parte del comercio minorista venezolano se vende por internet.</td></tr>
+<tr><td class="n">2</td><td>Modelo de negocio y fondeo</td><td><span class="chip par">En parte</span></td><td>Dos modalidades: Base (el comercio financia y cobra; Cashea repone lo impagado) y Express (Cashea compra las cuentas por cobrar con descuento, fondeada con certificados en la Bolsa de Caracas).<sup class="src">20</sup></td><td>Costo de cada dólar fondeado, saldo vigente y calce de plazos.</td></tr>
+<tr><td class="n">3</td><td>Red de comercios</td><td><span class="chip par">En parte</span></td><td>Activación de US$ 50 más IVA; 2 % o 5 % por venta; 2 % a 4 % por adelanto; tres vías de integración (QR, enlace y web). Entre 40.000 y 50.000 comercios según la fuente.<sup class="src">21</sup><sup class="src">23</sup><sup class="src">24</sup><sup class="src">27</sup></td><td>Tiempo y costo de afiliar un comercio; cuántos entran por integración; cuántos salen.</td></tr>
+<tr><td class="n">4</td><td>Usuario y experiencia</td><td><span class="chip par">En parte</span></td><td>12 millones de usuarios activos; inicial de 60 % en el nivel 1 y 20 % en los niveles 5 y 6; cuotas de 6, 9 y hasta 12 sin interés.<sup class="src">24</sup><sup class="src">26</sup><sup class="src">45</sup></td><td>Frecuencia de compra, retención a 90 días y tasa de aprobación.</td></tr>
+<tr><td class="n">5</td><td>Adquisición de usuarios</td><td><span class="chip par">En parte</span></td><td>Se apoya en el comercio: 247 de 505 anuncios en Meta invitan a una tienda; los referidos pagan 40 puntos por invitado.<sup class="src">44</sup></td><td>Costo por usuario y por comercio en cada canal.</td></tr>
+<tr><td class="n">6</td><td>Retención e ingresos por usuario</td><td><span class="chip fal">Falta información</span></td><td>El Club Cashea Más tiene seis niveles y premia el pago puntual con una inicial menor. No existe membresía paga.<sup class="src">24</sup><sup class="src">45</sup></td><td>Ingreso por usuario, cancelación mensual y tamaño del Club.</td></tr>
+<tr><td class="n">7</td><td>Precios e ingresos</td><td><span class="chip par">En parte</span></td><td>El comercio paga todo: la tarifa de servicio tecnológico la absorbe al 100 % el comercio. El comprador no paga intereses.<sup class="src">20</sup><sup class="src">47</sup></td><td>Ingreso total, margen y economía unitaria por venta.</td></tr>
+<tr><td class="n">8</td><td>Crédito y datos</td><td><span class="chip par">En parte</span></td><td>Cada plataforma lleva su propio historial; no hay buró compartido en Venezuela. Cashea declara impagos bajo 2 % de lo financiado.<sup class="src">20</sup><sup class="src">30</sup></td><td>Pérdida por nivel, por antigüedad de la venta y por producto.</td></tr>
+<tr><td class="n">9</td><td>Regulación</td><td><span class="chip par">En parte</span></td><td>Crédito con recursos propios fuera del sector bancario (oficio de Sudeban de 2022, citado por Cashea); certificados supervisados por SUNAVAL; los servicios de pago exigen autorización del BCV.<sup class="src">20</sup><sup class="src">33</sup></td><td>Postura oficial actual de Sudeban y del BCV: no respondieron a la prensa.</td></tr>
+<tr><td class="n">10</td><td>Competencia</td><td><span class="chip doc">Documentado</span></td><td>Ocho empresas globales en el cuadro de la primera nota. En Venezuela: Creditotal (2,3 millones de usuarios), Da+Cuotas, Ubii, Krece, Weppa, Lysto y UNIT Finance.<sup class="src">46</sup></td><td>Participación de mercado de cada una en Venezuela.</td></tr>
+</table>
+<h3>Las tres propuestas en una línea</h3>
+<table>
+<tr><th style="width:27%">Propuesta</th><th>Qué cambia</th><th style="width:30%">Impacto posible (ilustrativo)</th></tr>
+<tr><td><strong>1. Fondear con dinero de terceros</strong></td><td>Pasar la parte de los adelantos fondeada por terceros de 1,5 % a 25 %.</td><td>Cerca de US$ 300 millones de capital propio liberado en un año como 2026.</td></tr>
+<tr><td><strong>2. Comercios por integración, con Yummy</strong></td><td>Cashea prendido por defecto en Wink y en el Marketplace de Yummy.</td><td>Unos 4.000 comercios sin visita comercial: entre 8 % y 10 % de la red actual.</td></tr>
+<tr><td><strong>3. Una membresía paga</strong></td><td>Un nivel pago dentro del Club Cashea Más, a US$ 2 al mes.</td><td>1 % de los usuarios: US$ 2,9 millones al año. 3 %: US$ 8,6 millones al año.</td></tr>
+</table>
+</section>
+
+<section class="page">
+<div class="kicker">1 · El mercado</div>
+<h2>Pagar ya es digital; comprar, todavía no</h2>
+<p class="lead">El BNPL mundial crece, América Latina va atrasada y Venezuela tiene una particularidad: casi todo se paga en digital, pero pocas personas compran por internet. Ahí está el espacio.</p>
+<table>
+<tr><th style="width:17%">Ámbito</th><th style="width:34%">Indicador</th><th>Cifra</th><th style="width:10%">Año</th><th style="width:7%">Fuente</th></tr>
+<tr><td>Mundo</td><td>Volumen de compras con BNPL</td><td>US$ 300 mil millones; US$ 500 mil millones previstos</td><td class="n">2025 → 2030</td><td class="n"><sup class="src">1</sup></td></tr>
+<tr><td>Mundo</td><td>Billeteras en el valor del comercio electrónico</td><td>56 %; 63 % previstos</td><td class="n">2025 → 2030</td><td class="n"><sup class="src">2</sup></td></tr>
+<tr><td>Mundo</td><td>Apps de pago en el valor vendido en tienda</td><td>37 %; 46 % previstos</td><td class="n">2025 → 2030</td><td class="n"><sup class="src">1</sup></td></tr>
+<tr><td>América Latina</td><td>BNPL como parte del comercio electrónico</td><td>1 % (6 % en Norteamérica, 9 % en Europa)</td><td class="n">2025</td><td class="n"><sup class="src">3</sup><sup class="src">46</sup></td></tr>
+<tr><td>América Latina</td><td>Mercado de BNPL</td><td>US$ 16,2 mil millones; US$ 41,7 mil millones previstos</td><td class="n">2025 → 2030</td><td class="n"><sup class="src">46</sup></td></tr>
+<tr><td>Venezuela</td><td>Crecimiento del comercio electrónico</td><td>+97 % y +125 %</td><td class="n">2024, 2025</td><td class="n"><sup class="src">43</sup><sup class="src">39</sup></td></tr>
+<tr><td>Venezuela</td><td>Crecimiento de los pagos financiados</td><td>+170 %; más de 17 millones de financiamientos por US$ 1.360 millones</td><td class="n">2026</td><td class="n"><sup class="src">39</sup></td></tr>
+<tr><td>Venezuela</td><td>Transacciones por canales digitales</td><td>98 %</td><td class="n">2026</td><td class="n"><sup class="src">39</sup></td></tr>
+<tr><td>Venezuela</td><td>Operaciones de pago móvil</td><td>5.392 millones de operaciones (+70,3 %)</td><td class="n">2025</td><td class="n"><sup class="src">40</sup></td></tr>
+<tr><td>Venezuela</td><td>Personas que compraron por internet o por móvil</td><td>19,5 % de la población; 61,6 % usa internet</td><td class="n">2024</td><td class="n"><sup class="src">42</sup></td></tr>
+<tr><td>Venezuela</td><td>Comercio electrónico hecho desde el móvil</td><td>80 % de las operaciones</td><td class="n">2026</td><td class="n"><sup class="src">41</sup></td></tr>
+</table>
+<p>Dos lecturas. La primera: el BNPL pesa 1 % del comercio electrónico de América Latina frente a 6 % en Norteamérica y 9 % en Europa; el modelo está lejos de su techo en la región.<sup class="src">3</sup></p>
+<p>La segunda: en Venezuela el pago ya es digital (98 % de las transacciones por canales digitales y un pago móvil que crece 70 % al año),<sup class="src">39</sup><sup class="src">40</sup> pero apenas 19,5 % de las personas compró por internet o por móvil en 2024.<sup class="src">42</sup> Quien acerque la compra digital a esa mayoría encuentra un mercado que ya sabe pagar así.</p>
+</section>
+
+<section class="page">
+<div class="kicker">2 · El modelo</div>
+<h2>Cómo funciona Cashea hoy, visto desde fuera</h2>
+<p class="lead">Todo lo que sigue sale de la web de Cashea, de sus respuestas escritas a la prensa y de reportes de prensa de 2026. Son cifras declaradas por la empresa; no hay estados financieros auditados públicos.</p>
+<table>
+<tr><th style="width:18%">Pieza</th><th>Cómo funciona hoy</th><th style="width:8%">Fuente</th></tr>
+<tr><td><strong>Usuario</strong></td><td>Compra con una inicial y el resto en cuotas cada 14 días, sin intereses. La inicial baja de 60 % en el nivel 1 a 20 % en los niveles 5 y 6 del Club Cashea Más. En 2026 sumó cuotas de 6, 9 y hasta 12.</td><td class="n"><sup class="src">21</sup><sup class="src">24</sup><sup class="src">45</sup></td></tr>
+<tr><td><strong>Tamaño</strong></td><td>12 millones de usuarios activos y más de 110 millones de transacciones (octubre y agosto de 2026).</td><td class="n"><sup class="src">25</sup><sup class="src">26</sup></td></tr>
+<tr><td><strong>Comercio</strong></td><td>Paga una activación única de US$ 50 más IVA, entre 2 % y 5 % de cada venta y entre 2 % y 4 % de cada adelanto. Cashea le adelanta las cuotas cada semana y le cubre las cuotas impagadas.</td><td class="n"><sup class="src">21</sup><sup class="src">22</sup></td></tr>
+<tr><td><strong>Integración</strong></td><td>Tres vías de cobro: QR en tienda (vPOS), enlace de pago y botón web (Web Checkout), con credenciales que entrega Cashea.</td><td class="n"><sup class="src">23</sup></td></tr>
+<tr><td><strong>Red</strong></td><td>Entre 40.000 (web) y 50.000 (prensa de noviembre de 2026) comercios. En tres meses de 2026 sumó tantos aliados como en sus primeros cuatro años.</td><td class="n"><sup class="src">24</sup><sup class="src">27</sup></td></tr>
+<tr><td><strong>Fondeo</strong></td><td>Modalidad Base: el comercio financia y cobra; si el comprador no paga, Cashea le repone el monto. Modalidad Express: Cashea compra las cuentas por cobrar con descuento y las fondea con Certificados de Financiamiento Bursátil en la Bolsa de Valores de Caracas, registrados en SUNAVAL. En 2026 adelantó más de US$ 1.300 millones, casi todo con recursos propios (cerca de 1,5 % con inversionistas locales).</td><td class="n"><sup class="src">20</sup></td></tr>
+<tr><td><strong>Ingresos</strong></td><td>Una sola fuente: la tarifa de servicio tecnológico, absorbida al 100 % por los comercios. El comprador no paga intereses.</td><td class="n"><sup class="src">20</sup><sup class="src">47</sup></td></tr>
+<tr><td><strong>Riesgo</strong></td><td>Impago declarado bajo 2 % de lo financiado; 1,2 dólares de pérdida por cada 100 financiados, según el CEO. El historial de pagos vive dentro de Cashea: no hay buró compartido en Venezuela.</td><td class="n"><sup class="src">20</sup><sup class="src">25</sup><sup class="src">30</sup></td></tr>
+<tr><td><strong>Regulación</strong></td><td>Cashea cita un oficio de Sudeban de 2022: las operaciones con recursos propios no forman parte del sector bancario. Los certificados los supervisa SUNAVAL. Sudeban y el BCV no respondieron a la prensa.</td><td class="n"><sup class="src">20</sup></td></tr>
+<tr><td><strong>Competencia</strong></td><td>Creditotal (2,3 millones de usuarios), Da+Cuotas, Ubii, Krece, Weppa, Lysto y UNIT Finance, con el mismo esquema de inicial y cuotas.</td><td class="n"><sup class="src">46</sup></td></tr>
+<tr><td><strong>Noviembre de 2026</strong></td><td>Comercios reportaron retrasos en sus adelantos. Cashea lo atribuyó a errores de configuración y validaciones pendientes, y dijo haber resuelto cerca de 200 casos.</td><td class="n"><sup class="src">20</sup><sup class="src">27</sup></td></tr>
+</table>
+</section>
+
+<section class="page">
+<div class="kicker">3 · Propuesta 1</div>
+<h2>Fondear con dinero de terceros</h2>
+<div class="box"><div class="t">El problema</div>Cashea crece al ritmo de su propio capital. En 2026 adelantó más de US$ 1.300 millones a comercios y cerca del 98,5 % salió de recursos propios.<sup class="src">20</sup> Cada dólar de crecimiento cuesta un dólar de capital. Ninguno de los líderes mundiales crece así.</div>
+<h3>La ruta que se sigue afuera</h3>
+<table>
+<tr><th style="width:16%">Empresa</th><th style="width:22%">Con qué dinero crece</th><th>Cifra</th><th style="width:7%">Fuente</th></tr>
+<tr><td><strong>Klarna</strong></td><td>Depósitos de consumidores</td><td>90 % de su fondeo; US$ 13 mil millones en depósitos al cierre de 2025. Ese dinero le costó US$ 667 millones en 2025.</td><td class="n"><sup class="src">4</sup></td></tr>
+<tr><td><strong>Affirm</strong></td><td>Banco propio</td><td>El regulador de Estados Unidos aprobó su banco en diciembre de 2026; se prevé que origine entre 40 % y 50 % de los préstamos al final de su primer periodo.</td><td class="n"><sup class="src">9</sup></td></tr>
+<tr><td><strong>Tamara</strong></td><td>Deuda con bancos</td><td>Facilidad de deuda de hasta US$ 2.400 millones (Goldman Sachs, Citi y Apollo).</td><td class="n"><sup class="src">14</sup></td></tr>
+<tr><td><strong>Scalapay</strong></td><td>Línea bancaria</td><td>Línea de BNP Paribas de € 3.000 millones.</td><td class="n"><sup class="src">15</sup><sup class="src">46</sup></td></tr>
+<tr><td><strong>Zilch</strong></td><td>Titulización</td><td>Programa de £ 200 millones.</td><td class="n"><sup class="src">17</sup><sup class="src">46</sup></td></tr>
+<tr><td><strong>Nu</strong></td><td>Depósitos</td><td>US$ 41,9 mil millones en depósitos; el doble de su cartera de crédito.</td><td class="n"><sup class="src">18</sup></td></tr>
+<tr><td><strong>Mercado Libre</strong></td><td>Titulizaciones</td><td>US$ 2.852 millones titulizados.</td><td class="n"><sup class="src">46</sup></td></tr>
+<tr><td><strong>Cashea</strong></td><td>Recursos propios y certificados</td><td>98,5 % recursos propios; 1,5 % inversionistas locales.</td><td class="n"><sup class="src">20</sup></td></tr>
+</table>
+<h3>Lo que vemos en Cashea</h3>
+<p>El instrumento ya existe. Cashea emite Certificados de Financiamiento Bursátil en la Bolsa de Valores de Caracas, registrados en SUNAVAL, y fondea con ellos la modalidad Express.<sup class="src">20</sup> Lo que no existe a escala es el dinero de terceros: 1,5 % de los adelantos.</p>
+<p>La prensa de noviembre de 2026 reportó retrasos en los pagos a comercios y un descalce entre certificados a 14 días y cuotas cobradas hasta en 42 días; Cashea no confirmó esa versión.<sup class="src">27</sup><sup class="src">29</sup></p>
+<h3>Por qué podría no haberse hecho: las preguntas que hay que hacer</h3>
+<ul>
+<li><strong>Colchón obligatorio.</strong> La SUNAVAL exige que los activos cedidos superen el monto de los títulos emitidos. ¿Cuánto capital inmoviliza esa exigencia en cada emisión?<sup class="src">32</sup></li>
+<li><strong>Captación prohibida.</strong> La Ley de Instituciones del Sector Bancario castiga con 8 a 12 años de prisión a quien capte dinero del público sin autorización. Los depósitos al estilo Klarna no son una opción sin licencia bancaria.<sup class="src">34</sup></li>
+<li><strong>Servicios de pago.</strong> Ofrecer pagos o billetera a usuarios exige autorización del BCV como proveedor no bancario. En 2022 Sudeban cortó la billetera de Yummy prohibiendo a los bancos operar con ella.<sup class="src">33</sup><sup class="src">35</sup></li>
+<li><strong>Sin buró no hay precio.</strong> Sin historial crediticio compartido, un inversionista externo no puede medir el riesgo por su cuenta y pide más colchón. El CEO de Cashea describe ese intercambio como "en construcción".<sup class="src">30</sup></li>
+<li><strong>Mercado de capital pequeño.</strong> La cartera de crédito de los bancos venezolanos equivale a 2,7 % del PIB y el encaje legal llega a 73 % desde septiembre de 2026. Hay poco capital institucional disponible.<sup class="src">30</sup></li>
+</ul>
+<div class="box"><div class="t">La propuesta</div>Tres pasos, en orden de dificultad creciente.
+<ol>
+<li><strong>Abrir los datos.</strong> Publicar un reporte trimestral, auditado, con la pérdida por nivel y por antigüedad de la venta. Es el buró sustituto con el que un tercero puede ponerle precio a la cartera.</li>
+<li><strong>Ampliar los certificados a inversionistas institucionales locales</strong> con una emisión referenciada y una calificación independiente. Meta ilustrativa: pasar la parte de terceros de 1,5 % a 25 % de los adelantos en 24 meses.</li>
+<li><strong>Calzar plazos.</strong> Igualar el plazo de los certificados con el cobro real de una venta a 6, 9 o 12 cuotas (84, 126 y 168 días), para que ningún certificado venza antes que las cuotas que lo respaldan.</li>
+</ol>
+En paralelo, pedir a Sudeban y al BCV una opinión formal escrita sobre el programa. Hoy la empresa trabaja con un oficio de 2022 que la prensa no pudo confirmar.<sup class="src">20</sup></div>
+<div class="pc">
+<div class="pro"><div class="t">A favor</div><ul>
+<li>El crecimiento deja de depender del capital propio: cada dólar de terceros fondea un dólar de adelantos.</li>
+<li>Es la ruta que ya recorrieron Klarna, Tamara, Scalapay y Zilch, con instrumentos distintos según su regulación.<sup class="src">4</sup><sup class="src">14</sup><sup class="src">15</sup><sup class="src">17</sup></li>
+<li>Prepara el suelo para el financiamiento de carros y viviendas que el CEO anunció como etapa siguiente.<sup class="src">26</sup></li>
+<li>Disminuye la presión sobre el efectivo de los comercios en la modalidad Base.</li>
+</ul></div>
+<div class="con"><div class="t">En contra</div><ul>
+<li>Sin buró compartido, las primeras emisiones serán caras: exigen más colchón y pagan más tasa.<sup class="src">30</sup></li>
+<li>Cada paso regulatorio tiene un límite claro: captación, servicios de pago y colchón obligatorio.<sup class="src">32</sup><sup class="src">33</sup><sup class="src">34</sup></li>
+<li>Exige publicar datos de pérdida que hoy la empresa no publica.</li>
+<li>Si los impagos suben, el inversionista los verá antes que el comercio.</li>
+</ul></div>
+</div>
+<div class="box imp"><div class="t">Impacto (cálculo ilustrativo)</div>Hoy 98,5 % de los adelantos se paga con recursos propios.<sup class="src">20</sup> Pasar la parte de terceros de 1,5 % a 25 % habría liberado cerca de US$ 300 millones de capital propio en un año como 2026 (23,5 % de US$ 1.300 millones). Ese capital es el que financia el siguiente producto. El costo existe: Klarna pagó US$ 667 millones en 2025 por sus depósitos; el dinero de terceros no es gratis.<sup class="src">4</sup></div>
+<h3>Preguntas para Cashea</h3>
+<ol class="q">
+<li>¿Qué parte de los US$ 1.300 millones adelantados en 2026 salió de recursos propios y cuánto cuesta hoy cada dólar fondeado?</li>
+<li>¿Qué exige SUNAVAL a cada emisión de certificados (colchón, plazo, calificación) y por qué los inversionistas institucionales son hoy 1,5 %?</li>
+<li>¿Cuál es el plazo de los certificados frente al cobro real de una venta a 12 cuotas?</li>
+<li>¿Se ha pedido una opinión formal a Sudeban o al BCV más allá del oficio de 2022? ¿Qué impediría una billetera o un esquema de depósitos?</li>
+<li>¿Qué pasó con los retrasos de noviembre de 2026 y qué cambió para que no se repitan?</li>
+</ol>
+</section>
+
+<section class="page">
+<div class="kicker">4 · Propuesta 2</div>
+<h2>Comercios por integración, con Yummy</h2>
+<div class="box"><div class="t">El problema</div>La red de comercios crece a mano. Un comercio entra por una visita, paga US$ 50 de activación y aprende el flujo.<sup class="src">21</sup> Cashea invita comercios por publicidad: 247 de 505 anuncios en Meta apuntan a tiendas.<sup class="src">44</sup> Así llegó a entre 40.000 y 50.000 comercios en cuatro años, con retrasos reportados cuando la red creció de golpe.<sup class="src">24</sup><sup class="src">27</sup> Afuera, la red crece por integración: Klarna atribuye 59 % más comercios a las integraciones prendidas por defecto en los procesadores de pago.<sup class="src">46</sup></div>
+<h3>El hueco en Venezuela</h3>
+<p>El país ya paga en digital (98 % de las transacciones por canales digitales), pero sólo 19,5 % de las personas compró por internet en 2024.<sup class="src">39</sup><sup class="src">42</sup> Yummy es la plataforma que está cerrando esa brecha: 4 millones de usuarios registrados, 35 ciudades, Wink como punto de venta gratuito y un Marketplace web con más de 70.000 productos lanzado en noviembre de 2026, con pagos en cuotas por Cashea.<sup class="src">36</sup><sup class="src">38</sup></p>
+<table>
+<tr><th style="width:24%">Qué trae Yummy</th><th>Cifra</th><th style="width:7%">Fuente</th></tr>
+<tr><td>Usuarios registrados</td><td>4 millones; más de 100.000 conductores</td><td class="n"><sup class="src">36</sup></td></tr>
+<tr><td>Cobertura</td><td>35 ciudades en Venezuela; 6 años operando</td><td class="n"><sup class="src">36</sup></td></tr>
+<tr><td>Comercios aliados</td><td>Más de 8.000 (junio de 2022; la cifra actual no se publica)</td><td class="n"><sup class="src">37</sup></td></tr>
+<tr><td>Punto de venta</td><td>Wink POS, gratuito y sin comisiones</td><td class="n"><sup class="src">36</sup></td></tr>
+<tr><td>Marketplace</td><td>Más de 450.000 usuarios activos; 0 % de comisión por venta; planes de US$ 24, 99 y 200 al mes (cifras declaradas por Yummy)</td><td class="n"><sup class="src">38</sup></td></tr>
+<tr><td>Con Cashea</td><td>Cashea disponible en Wink desde septiembre de 2025; Marketplace con cuotas por Cashea desde noviembre de 2026</td><td class="n"><sup class="src">38</sup></td></tr>
+</table>
+<div class="box"><div class="t">La propuesta</div>Que Cashea entre a un comercio cuando el comercio entra a Yummy.
+<ol>
+<li><strong>Prendido por defecto.</strong> Todo comercio que activa Wink o publica en el Marketplace queda habilitado para cobrar con Cashea, sin visita ni trámite adicional.</li>
+<li><strong>Una sola incorporación.</strong> El equipo comercial de Yummy, que ya firma comercios para el Marketplace, presenta Cashea en la misma visita, con un guion y una meta compartida.</li>
+<li><strong>Cuotas donde ya hay compra digital.</strong> Cashea como medio de pago en cuotas por defecto en el Marketplace de supermercado, farmacia, electrónica y moda.</li>
+<li><strong>Datos con permiso.</strong> Con autorización del usuario, el historial de pagos en Yummy alimenta el puntaje de Cashea: el historial compartido que Venezuela no tiene.<sup class="src">30</sup></li>
+<li><strong>Medición.</strong> Comercios activados por integración frente a visita directa, ventas por comercio en cada vía y porcentaje de compradores del Marketplace que usan cuotas.</li>
+</ol></div>
+<div class="pc">
+<div class="pro"><div class="t">A favor</div><ul>
+<li>Costo por comercio más bajo: sin visita, y el comercio llega ya digitalizado, con catálogo y punto de venta.</li>
+<li>Yummy aporta la demanda: 4 millones de usuarios y la compra digital que a Cashea le falta como canal.<sup class="src">36</sup></li>
+<li>Sigue la tendencia mundial: las billeteras y apps de pago ya son 56 % del valor del comercio electrónico y 37 % del valor vendido en tienda.<sup class="src">1</sup><sup class="src">2</sup></li>
+<li>Un solo socio con presencia en 35 ciudades reemplaza parte del trabajo de campo.</li>
+</ul></div>
+<div class="con"><div class="t">En contra</div><ul>
+<li>Dependencia de un socio con agenda propia en pagos y con antecedente regulatorio: Sudeban le cerró la billetera en 2022.<sup class="src">35</sup></li>
+<li>Hay que negociar el reparto: Yummy cobra planes de US$ 24 a 200 al mes y Cashea cobra 2 % a 5 % por venta; el comercio debe poder con ambas.<sup class="src">21</sup><sup class="src">38</sup></li>
+<li>Conflicto con el equipo comercial propio de Cashea, que hoy mide su resultado por comercios afiliados.</li>
+<li>El tamaño actual de la red de Wink no se publica.</li>
+</ul></div>
+</div>
+<div class="box imp"><div class="t">Impacto (cálculo ilustrativo)</div>Yummy sumaba más de 8.000 empresas aliadas en 2022; la cifra actual no se publica.<sup class="src">37</sup> Activar Cashea en la mitad, sin visita comercial, equivale a unos 4.000 comercios: entre 8 % y 10 % de la red actual de Cashea. Del otro lado, el Marketplace ya reúne más de 450.000 usuarios activos con Cashea disponible.<sup class="src">38</sup> Para dimensionarlo de verdad hacen falta dos datos que hoy no se publican: el costo y el tiempo de afiliación, y la cantidad de comercios activos en Wink.</div>
+<h3>Preguntas para Cashea</h3>
+<ol class="q">
+<li>¿Cuántos comercios entraron en 2026 por venta directa y cuántos por integración (Wink, Marketplace, pasarela)?</li>
+<li>¿Cuánto cuesta y cuánto tarda hoy afiliar un comercio?</li>
+<li>¿Qué cubre el acuerdo actual con Yummy (exclusividad, datos, comisiones) y cuántos comercios usan Wink?</li>
+<li>¿Qué porcentaje de las ventas viene de la web o del punto de venta del comercio frente a la app?</li>
+</ol>
+</section>
+
+<section class="page">
+<div class="kicker">5 · Propuesta 3</div>
+<h2>Una membresía paga</h2>
+<div class="box"><div class="t">El problema</div>Cashea cobra a una sola billetera: el comercio. La tarifa de servicio tecnológico la absorbe al 100 % el comercio y el comprador no paga intereses.<sup class="src">20</sup><sup class="src">47</sup> Si el comercio resiste las comisiones o los adelantos se frenan, el ingreso se frena con él. El usuario que más compra deja, hoy, cero ingresos por su parte.</div>
+<h3>La ruta que se sigue afuera</h3>
+<table>
+<tr><th style="width:13%">Empresa</th><th style="width:13%">Membresía</th><th style="width:16%">Precio</th><th>Qué incluye</th><th style="width:22%">Resultado publicado</th><th style="width:6%">Fuente</th></tr>
+<tr><td><strong>Sezzle</strong></td><td>Premium</td><td>US$ 13,99 al mes</td><td>Pagar en cuotas en Amazon, Walmart y Target; 250 tarjetas de regalo; sin comisiones de servicio; una reprogramación gratuita; soporte prioritario.</td><td>955.000 suscriptores (3T 2026); US$ 99,4 millones al año, 22 % de su ingreso; 9 transacciones más por trimestre que un no suscriptor.</td><td class="n"><sup class="src">10</sup><sup class="src">11</sup><sup class="src">12</sup><sup class="src">13</sup></td></tr>
+<tr><td><strong>Klarna</strong></td><td>Plus, Premium y Max</td><td>€ 9,99, € 19,99 y € 44,99 al mes</td><td>Cashback de 0,5 % a 1,5 %; hasta 23 suscripciones digitales incluidas; sin comisiones de servicio.</td><td>3,5 millones de suscripciones (4T 2025, muchas en prueba); la empresa la presenta como "alternativa justa a la tarjeta de crédito".</td><td class="n"><sup class="src">5</sup><sup class="src">7</sup></td></tr>
+<tr><td><strong>Tabby</strong></td><td>Tabby Plus</td><td>AED 59 al mes (un mes gratis)</td><td>5 % de cashback en categorías elegidas; cuotas sin comisión en comercios no asociados; Pay in 6 gratuito.</td><td>Precios y beneficios vigentes en mayo de 2026.</td><td class="n"><sup class="src">16</sup></td></tr>
+<tr><td><strong>Zilch</strong></td><td>Extra, Plus y Pro</td><td>£ 2,99, £ 4,99 y £ 8,99 al mes</td><td>Recompensas de hasta 7 % pagando al contado; tarjeta física; adelantos.</td><td>Lanzamiento de Pro antes del Black Friday de 2025.</td><td class="n"><sup class="src">17</sup></td></tr>
+<tr><td><strong>Mercado Libre</strong></td><td>Meli+</td><td>Desde 99 pesos mexicanos al mes</td><td>Disney+, envíos gratis, cuotas extra sin interés, cashback con la tarjeta Mercado Pago.</td><td>Meta: duplicar suscriptores en 12 meses (Argentina, 2026).</td><td class="n"><sup class="src">19</sup></td></tr>
+<tr><td><strong>Rappi y PedidosYa</strong></td><td>Pro y Plus</td><td>Según país</td><td>Envío gratis y descuentos.</td><td>La membresía se justifica por lo que se ahorra en envíos.</td><td class="n"><sup class="src">48</sup></td></tr>
+</table>
+<h3>Lo que vemos en Cashea</h3>
+<p>El Club Cashea Más ya tiene lo que una membresía necesita: seis niveles, puntos, referidos de 40 puntos por invitado y un premio claro, la inicial que baja de 60 % a 20 %.<sup class="src">44</sup><sup class="src">45</sup> Lo que no tiene es precio. El nivel se gana pagando puntual; nadie paga por él.</p>
+<div class="box"><div class="t">La propuesta</div>Un nivel pago dentro del Club, a US$ 2 al mes, con beneficios que se pagan solos.
+<ul>
+<li><strong>Precio:</strong> US$ 2 al mes. Está por debajo de Sezzle (US$ 13,99) y de Klarna (€ 9,99) y cerca de Meli+ en México (99 pesos).<sup class="src">5</sup><sup class="src">10</sup><sup class="src">19</sup></li>
+<li><strong>Beneficios:</strong> una inicial un nivel más baja que la que corresponde al usuario; una reprogramación de cuota gratis al mes; cuotas de 12 sin gastar puntos; 1 % de devolución en puntos en comercios aliados; atención prioritaria por WhatsApp; descuentos de aliados.</li>
+<li><strong>Piloto:</strong> 90 días con 10.000 usuarios invitados en Caracas, Maracaibo y Valencia. Se mide conversión a pago, retención a 90 días y transacciones por suscriptor frente a un grupo igual sin la oferta.</li>
+<li><strong>Regla:</strong> el ahorro mensual visible debe superar el precio. Rappi y PedidosYa venden la membresía con esa cuenta.<sup class="src">48</sup></li>
+</ul></div>
+<div class="pc">
+<div class="pro"><div class="t">A favor</div><ul>
+<li>Es ingreso que no depende del comercio: rompe la dependencia de una sola billetera.<sup class="src">20</sup></li>
+<li>Los suscriptores compran más: en Sezzle hacen 9 transacciones más por trimestre, y eso también aumenta lo que pagan los comercios.<sup class="src">12</sup></li>
+<li>El Club ya existe: niveles, puntos y premios están construidos; falta la capa de pago.<sup class="src">45</sup></li>
+<li>Una membresía es un servicio comercial, no un crédito: menos recorrido regulatorio que un producto de financiamiento nuevo.</li>
+</ul></div>
+<div class="con"><div class="t">En contra</div><ul>
+<li>No hay precedente publicado de membresías de consumo pagas en Venezuela: la disposición a pagar es una incógnita.</li>
+<li>Los beneficios que tocan términos de crédito (la inicial) pueden llamar la atención del regulador; conviene opinión legal previa.</li>
+<li>Si el nivel se puede comprar, el juego de ganárselo pagando puntual pierde fuerza. El nivel pago debe dar beneficios distintos de los del nivel ganado.</li>
+<li>La primera cancelación es el riesgo: en Klarna muchas de las 3,5 millones de suscripciones estaban en prueba.<sup class="src">7</sup></li>
+</ul></div>
+</div>
+<div class="box imp"><div class="t">Impacto (cálculo ilustrativo)</div>Con 12 millones de usuarios activos,<sup class="src">26</sup> 1 % pagando US$ 2 al mes son US$ 240.000 al mes, US$ 2,9 millones al año; 3 %, US$ 8,6 millones al año. Sezzle obtuvo 22 % de sus ingresos de la suscripción en 2025.<sup class="src">13</sup> El efecto mayor puede estar en la frecuencia: 9 transacciones más por trimestre por suscriptor multiplican lo que el comercio paga en comisiones.<sup class="src">12</sup> Para dimensionarlo hace falta el ingreso actual por usuario.</div>
+<h3>Preguntas para Cashea</h3>
+<ol class="q">
+<li>¿Cuántos usuarios hay en el Club Cashea Más y en cada nivel?</li>
+<li>¿Con qué frecuencia compra cada nivel?</li>
+<li>¿Se ha probado o discutido una membresía paga? ¿Qué beneficios se consideraron?</li>
+<li>¿Qué opina el equipo legal sobre beneficios que tocan la inicial o los plazos?</li>
+</ol>
+</section>
+
+<section class="page">
+<div class="kicker">6 · Para la reunión</div>
+<h2>Preguntas para la reunión</h2>
+<ol class="q">
+<li>¿Qué parte de los US$ 1.300 millones adelantados en 2026 salió de recursos propios y cuánto cuesta hoy cada dólar fondeado?</li>
+<li>¿Qué exige SUNAVAL a cada emisión de certificados y por qué los inversionistas institucionales son hoy 1,5 %?</li>
+<li>¿Cuál es el plazo de los certificados frente al cobro real de una venta a 6, 9 o 12 cuotas?</li>
+<li>¿Se ha pedido una opinión formal a Sudeban o al BCV más allá del oficio de 2022? ¿Qué impediría una billetera o un esquema de depósitos?</li>
+<li>¿Cuántos comercios entraron en 2026 por venta directa y cuántos por integración? ¿Cuánto cuesta y cuánto tarda afiliar uno?</li>
+<li>¿Qué cubre el acuerdo actual con Yummy y cuántos comercios usan Wink?</li>
+<li>¿Cuántos usuarios hay en el Club Cashea Más y en cada nivel? ¿Con qué frecuencia compra cada nivel?</li>
+<li>¿Se ha probado una membresía paga? ¿Qué opina el equipo legal sobre beneficios que tocan la inicial?</li>
+<li>¿Cuál es la pérdida real por nivel, por antigüedad y por producto? ¿Se comparten historiales con otras plataformas hoy?</li>
+<li>¿Qué pasó con los retrasos de noviembre de 2026 y qué cambió para que no se repitan?</li>
+</ol>
+<h3>Información a pedir</h3>
+<table>
+<tr><th style="width:24%">Área</th><th>Qué pedir</th></tr>
+<tr><td><strong>Fondeo</strong></td><td>Fuentes de fondeo por modalidad, costo de cada una, plazos de los certificados y saldo vigente.</td></tr>
+<tr><td><strong>Crédito</strong></td><td>Pérdida por nivel, por antigüedad de la venta y por producto; tasa de aprobación; solicitudes y montos.</td></tr>
+<tr><td><strong>Comercios</strong></td><td>Comercios activos, venta por comercio, tiempo y costo de afiliación, entrada por integración frente a visita, comercios que salen.</td></tr>
+<tr><td><strong>Usuarios</strong></td><td>Frecuencia de compra, retención a 90 días, ingreso por usuario y por comercio.</td></tr>
+<tr><td><strong>Adquisición</strong></td><td>Costo por usuario y por comercio en cada canal.</td></tr>
+<tr><td><strong>Club</strong></td><td>Miembros por nivel, frecuencia por nivel, pruebas de beneficios.</td></tr>
+<tr><td><strong>Regulación</strong></td><td>Oficios y opiniones legales vigentes sobre el modelo, los certificados y los servicios de pago.</td></tr>
+<tr><td><strong>Yummy</strong></td><td>Alcance del acuerdo actual y comercios activos en Wink y en el Marketplace.</td></tr>
+</table>
+</section>
+
+<section class="page">
+<div class="kicker">Fuentes</div>
+<h2>Fuentes consultadas</h2>
+<p class="small">Todas consultadas entre el 29 y el 30 de diciembre de 2026. Las marcadas «sólo fragmento» se vieron en el resumen del buscador, no en la página completa.</p>
+<ol class="srcs">
+<li>Worldpay y Global Payments, Global Payments Report 2026 (31/3/2026). globalpayments.com/news-and-stories/global-payments-report-2026</li>
+<li>Worldpay, «What 63,000 shoppers just told us about paying» (mayo de 2026). worldpay.com/insights/articles/what-63000-shoppers-just-told-us-about-paying</li>
+<li>Worldpay, Global Payments Report 2026, capítulo de América Latina (2026), vía la nota de investigación de la fuente 46.</li>
+<li>Klarna Group, Form 20-F 2025 (febrero de 2026). sec.gov/Archives/edgar/data/0002003292/000200329226000007/klar-20251231.htm</li>
+<li>Klarna, «The fairest of them all» (13/8/2026). klarna.com/international/press/the-fairest-of-them-all-klarna-supercharges-memberships-removing-fees-boosting-cashback-and-increasing-annual-value-to-as-much-as-eur6-000/</li>
+<li>Payments Dive, «Klarna touts perks to take on banks» (noviembre de 2025). paymentsdive.com/news/klarna-touts-new-perks-to-take-on-banks-premium-cards-debit/803904/</li>
+<li>Klarna, resultados del 4T 2025 (6-K, 19/2/2026) y F-1/A (2/9/2025); sólo fragmento.</li>
+<li>Affirm, Form 10-K, año fiscal 2026 (27/8/2026). investors.affirm.com/static-files/1cba8462-bfcd-40e9-9b7a-7674cb7162b8</li>
+<li>Affirm, comunicado sobre la aprobación de Affirm Bank por la FDIC (10/12/2026); sólo fragmento. investors.affirm.com/news-releases/news-release-details/affirm-receives-fdic-approval-establish-affirm-bank</li>
+<li>Sezzle Legal, «Licenses, Fees & Subscriptions» (actualizado el 11/12/2026). legal.sezzle.com/fees/en-us</li>
+<li>Sezzle, «What is Sezzle Premium?» (9/12/2025). shopper-help.sezzle.com/hc/en-us/articles/6430162380948-What-is-Sezzle-Premium-and-how-do-I-sign-up</li>
+<li>Sezzle, presentación del 3T 2026 (noviembre de 2026) y transcripción de la llamada; la cifra de 955.000, sólo fragmento. assets.ctfassets.net/6d085vujy22q/6iegPKwXYU1iZNAzT47dJf/d1c4a7fd8ad8cac4deaa4d0721226dd2/Sezzle_Q3_2026_Overview_Presentation.pdf</li>
+<li>Sezzle, Form 10-K, año fiscal 2025 (2026); sólo fragmento. sec.gov/Archives/edgar/data/1662991/000166299126000016/szl-20251231.htm</li>
+<li>Reuters (15/9/2025). reuters.com/world/middle-east/saudi-fintech-start-up-tamara-lands-up-24-billion-financing-deal-2025-09-15/ ; Saudi Founders, ficha de Tamara (25/10/2026). saudifounders.co/en/startups/tamara/</li>
+<li>Corriere della Sera (30/6/2026). corriere.it/economia/aziende/26_giugno_30/scalapay-dalle-partnership-con-le-banche-agli-investimenti-in-ai</li>
+<li>Tabby, «What is Tabby Plus?» y «Tabby Plus Benefits» (18/5/2026). tabby.ai/en-AE/help/help-tabby-plus/what-is-tabby-plus</li>
+<li>Zilch, «What are the Zilch plans?» (centro de ayuda, sin fecha). help.zilch.com/en/articles/334626-what-are-the-zilch-plans</li>
+<li>Nu Holdings, resultados del 4T y del año 2025 (25/2/2026). nu.com/en/newsroom/company/nu-holdings-ltd-reports-fourth-quarter-and-full-year-2025-financial-results</li>
+<li>Mercado Pago, «Mercado Crédito», México (2026). mercadopago.com.mx/mercado-credito ; Mercado Libre México, planes de Meli+. mercadolibre.com.mx/suscripciones/ ; Mercado Libre Argentina, Meli+ (2026). mercadolibre.com.ar/suscripciones/melimas ; La Nación (septiembre de 2026); sólo fragmento. lanacion.com.ar/economia/negocios/el-ecosistema-de-mercado-libre-ya-representa-el-1-del-pbi-argentino-nid10092026</li>
+<li>El Pitazo (29/11/2026), «Cashea responde a El Pitazo sobre los retrasos en pagos, su financiamiento y quién supervisa sus operaciones». elpitazo.net/economia/cashea-responde-a-el-pitazo-sobre-los-retrasos-en-pagos-su-financiamiento-y-quien-supervisa-sus-operaciones/</li>
+<li>Cashea, página para comercios (consultada el 30/12/2026). cashea.app/comercios</li>
+<li>Cashea, preguntas frecuentes para comercios e Intercom, «¿Qué es el compromiso Cashea?». cashea.app/preguntas-frecuentes/c/como-funciona-cashea-para-comercios ; intercom.help/cashea/es/articles/6594836-que-es-el-compromiso-cashea</li>
+<li>Cashea, documentación para integradores (consultada el 30/12/2026). docs.cashea.app/apis/introduction</li>
+<li>Cashea, portada y página de novedades (consultadas el 30/12/2026). cashea.app ; cashea.app/releases</li>
+<li>Banca y Negocios (6/8/2026), entrevista con Pedro Vallenilla. bancaynegocios.com/exclusivo-cashea-un-fenomeno-social-que-aspira-duplicar-su-mercado-en-2026/</li>
+<li>Arepatecnológica (25/10/2026). arepatecnologica.com/cashea-financiar-carros-viviendas-12-millones-usuarios/</li>
+<li>Correo del Caroní (23/11/2026), con citas de El Nacional. correodelcaroni.com/laboral-economia/que-pasa-con-cashea-y-cuantos-afiliados-estan-afectados/</li>
+<li>PR Newswire (21/7/2026). prnewswire.com/news-releases/venezuelas-cashea-raises-100-million-from-global-investors-302830934.html</li>
+<li>Infod (26/11/2026); afirmaciones de prensa no confirmadas por Cashea. infod.io/cashea-enfrenta-crisis-de-liquidez-tras-agotar-us20-millones-en-deuda-para-financiar-su-expansion-en-factoring/</li>
+<li>Bloomberg Línea (2026), «El crédito al consumo crece en Venezuela, pero aún sin un historial común para medir el riesgo». bloomberglinea.com/latinoamerica/venezuela/el-credito-al-consumo-crece-en-venezuela-pero-aun-sin-un-historial-comun-para-medir-el-riesgo</li>
+<li>Ágora Abogados (25/3/2026), «Fintech in Venezuela: ITFB regulation». agoralatam.com/insights/fintech-venezuela-itfb-regulation</li>
+<li>Ágora Abogados (11/5/2026), «Venezuela: securities financing, four mechanisms». agoralatam.com/es/insights/venezuela-securities-financing-four-mechanisms-2026</li>
+<li>SUDEBAN, página oficial sobre Instituciones de Tecnología Financiera del Sector Bancario. sudeban.gob.ve/index.php/instituciones-de-tecnologia-financiera-del-sector-bamcario/</li>
+<li>Badell Madrid, R., «Consideraciones sobre la Ley de Instituciones del Sector Bancario», Revista de Derecho Público nº 140 (22/7/2015). revistadederechopublico.com/wp-content/uploads/2022/11/140-Consideraciones_ley_instituciones_sector_bancario_Rafael_Badell.pdf</li>
+<li>Bloomberg Línea (28/9/2022): Sudeban prohíbe a la banca operar con Yummy; sólo fragmento. bloomberglinea.com/2022/09/28/sudeban-prohibe-a-entidades-bancarias-venezolanas-la-apertura-de-cuentas-o-transacciones-de-yummy</li>
+<li>Yummy, sitio oficial (consultado el 30/12/2026). yummysuperapp.com</li>
+<li>TechCrunch (2/6/2022). techcrunch.com/2022/06/02/yummy-delivery-ridesharing-superapp-latam</li>
+<li>Yummy Marketplace: info.yummy-marketplace.com ; yummy-marketplace.com/blog/comprar-en-cuotas-con-cashea (30/11/2026) ; Prensa Mercosur (17/11/2026). presnamercosur.org/2026/11/17/yummy-lanza-su-plataforma-marketplace-en-version-web-con-mas-de-70-000-productos-y-pagos-con-cashea/ ; LinkedIn de Yummy (11/9/2025).</li>
+<li>Cavecom-e, cifras de 2025 y 2026, vía Finanzas Digital (2025). finanzasdigital.com/comercio-electronico-venezuela-2025-2 ; y El Nacional (diciembre de 2026). elnacional.com/2026/12/cavecom-e-reporto-un-crecimiento-de-170-de-los-pagos-financiados-en-venezuela-durante-2026</li>
+<li>Banco Central de Venezuela, Boletín Económico 3-2026. bcv.org.ve/system/files/publicaciones/bcvoz_economico_3_2026.pdf</li>
+<li>CONATEL (enero de 2026), con datos de Cavecom. conatel.gob.ve/80-de-las-operaciones-de-comercio-electronico-se-realizan-a-traves-de-dispositivos-moviles</li>
+<li>ICEX, informe e-País, Comercio electrónico Venezuela 2024 (resumen), con datos de DataReportal; sólo fragmento. icex.es/content/dam/icex/centros/venezuela/documentos/2024/informe-e-pais-comercio-electronico-venezuela-2024-resumen.pdf</li>
+<li>Ministerio del Poder Popular de Economía, Finanzas y Comercio Exterior (2025); sólo fragmento. mppef.gob.ve/comercio-electronico-en-el-pais-se-incremento-un-97-en-el-2024</li>
+<li>Boomit, «Radar Fintech Venezuela» (13/11/2026). boomit.us/radar-fintech/venezuela-nov-2026/informe</li>
+<li>Forbes Colombia (8/10/2025). forbes.co/emprendedores/cashea-fintech-credito-venezuela</li>
+<li>Nota de investigación «Ref-Cashea-BNPL-GTM-20261230» (30/12/2026), con 38 fuentes: tabla de ocho empresas, regulación internacional, competencia local venezolana, integraciones de Klarna y Zilch, mercado de BNPL en América Latina.</li>
+<li>NextIdea (11/12/2026); sólo fragmento. nextidea4u.com/news/545-cashea-como-la-fintech-venezolana-levanto-us-100-millones-en-cuatro-anos</li>
+<li>Chocale (abril de 2024), comparativa de membresías; sólo fragmento. chocale.cl/2024/04/suscripcion-delivery-ecommerce-supermercados-uber-one-rappi-pro-pedidosya-plus-jumbo-prime-y-meli-mas</li>
+<li>Bloomberg Línea (octubre de 2026), CIGED Venezuela: economía digital estimada en US$ 80.000 millones. bloomberglinea.com/latinoamerica/venezuela/venezuela-busca-regular-una-economia-digital-que-el-sector-estima-en-us80000-millones</li>
+</ol>
+</section>
+
+</div>
+</body>
+</html>
